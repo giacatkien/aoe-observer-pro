@@ -17,7 +17,7 @@ Nút Streamer cạnh "Kiểm tra hệ thống": overlay cho livestream, đúng b
   - Bật "Overlay cho livestream", bấm Sao chép, vào OBS thêm nguồn Trình duyệt (Browser), dán đường dẫn, rộng 1920, cao 1080. OBS nào đã gắn đường dẫn http://127.0.0.1:31998/overlay-stream từ trước thì không phải sửa gì.
   - Tắt AOEOverlayStream.exe bản cũ đi, hai bản không chạy cùng lúc được. Mở launcher là overlay chạy, thoát hẳn launcher thì overlay tắt.
   - Chín ô để bật tắt từng khối, OBS đổi ngay. "Chỉnh vị trí các khối" mở trang kéo thả trong trình duyệt, bấm Lưu thì OBS mới đổi. "Hiện trận mẫu 30 giây" để đặt chỗ khi chưa vào trận.
-  - Trận qua mạng: trong lúc chơi overlay chỉ có số của chính bạn, cùng tên và quân của mọi người. Biểu đồ Timeline đợi bạn rời trận rồi mới hiện, trong 1 phút, vì trong đó có dân số của đối thủ. Trận offline thì Timeline hiện suốt trận.
+  - Trận qua mạng: trong lúc chơi overlay chỉ có số của chính bạn, cùng tên và quân của mọi người. Biểu đồ Timeline hiện cả trận, giống Timeline trong menu Achievements của game, và ở lại 1 phút sau khi bạn rời trận.
   - Khung camera nằm cạnh Timeline, đúng tỷ lệ 16:9. Trong OBS kéo nguồn camera xuống dưới nguồn overlay, bấm chuột phải vào camera, chọn Biến đổi, Chỉnh sửa biến đổi: vị trí 1169 x 903, kích thước 315 x 177.
   - Khung bản đồ nhỏ viền quanh bản đồ của game, có thứ, ngày và giờ của máy này, chỉ hiện khi đang trong trận. Khớp với game chạy 1024x768 phóng kín màn hình; độ phân giải khác thì kéo và phóng ở "Chỉnh vị trí các khối".
   - Khối Tỷ số nằm trên cùng ở giữa, sát bảng tên người chơi: tên, tỷ số, VS, tỷ số, tên. Dưới chữ VS để trống cho dòng pop của game (F11). Điền tên hai bên trong bảng Streamer, bên trái là bên của bạn. Ai đầu hàng đầu tiên thì bên đó thua, bên kia được cộng 1; mỗi trận chỉ tính một lần. Chỉ tự tính trận mà tất cả đều là người thật: trận có máy (computer) và trận chơi một mình không tính.
@@ -29,6 +29,7 @@ Bấm dấu X chỉ ẩn launcher xuống khay đồng hồ để vẫn tự ghi
 
 GHI TRẬN
 1. Mở Age of Empires hoặc Rise of Rome, bản nào cũng được (tool tự tìm game đang chạy và thư mục của nó), vào một trận bất kỳ (1vs1 đến 8 người), chơi một mình hoặc qua mạng (LAN, XArena, EGO Play...).
+   Mỗi lần mở tool, Windows hỏi quyền quản trị cho bộ ghi một lần: chọn Yes. Nhờ vậy game chạy bằng quyền quản trị (như qua XArena) cũng ghi được ngay, không phải ra ngoài bấm cho phép. Chọn No thì tool vẫn ghi được các game chạy bình thường. Khi tool tự khởi động cùng Windows, bảng hỏi có thể nằm dưới thanh tác vụ, là biểu tượng cái khiên nhấp nháy.
    Trận qua mạng: tệp ghi được khóa trong lúc chơi, hết trận mới hiện trong danh sách và xem được.
 2. Launcher báo "ĐANG GHI" kèm đồng hồ ngay khi trận bắt đầu. Ở bảng điểm cuối trận, bấm Close để hoàn tất tệp.
 Mỗi trận là MỘT tệp: E:\AOE-Recordings\Tran-<ngày-giờ>.aoerec (trận 8 người khoảng 3 MB mỗi phút), xem được ngay khi hết trận.
@@ -112,5 +113,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Trận lưu ở ổ E: hoặc D:, máy chỉ có ổ C: thì lưu trong thư mục Videos.
 
 BẢN QUYỀN
-AOE Observer Pro, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.1, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.

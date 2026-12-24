@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-by **Gia Cát Kiên**
+By **Gia Cát Kiên** · v1.1
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -46,7 +46,9 @@ Get-FileHash .\AOE-Observer-Pro.exe
 
 ### Bước 3. Chờ tool tự cài
 
-Lần đầu tool tự chép chương trình vào máy trong vài giây, rồi launcher tự mở. Bạn không phải chọn gì.
+Lần đầu tool tự chép chương trình vào máy trong vài giây, rồi launcher tự mở.
+
+Khi launcher mở, Windows hỏi quyền quản trị cho bộ ghi. Bấm **Yes** để ghi được cả các game chạy bằng quyền quản trị, ví dụ game mở qua XArena. Windows hỏi lại mỗi lần bạn mở tool.
 
 ![Màn khởi động](hinh/khoi-dong.jpg)
 
@@ -68,7 +70,7 @@ Mở game và vào một trận như bình thường. Launcher chuyển sang **�
 
 ![Launcher đang ghi](hinh/dang-ghi.jpg)
 
-Nếu launcher báo **CẦN CHO PHÉP**, game đang chạy bằng quyền quản trị viên. Bấm **CHO PHÉP GHI GAME NÀY**, rồi chọn **Yes** khi Windows hỏi.
+Nếu launcher báo **CẦN CHO PHÉP** thì lúc mở tool bạn đã chọn No. Bấm **CHO PHÉP GHI GAME NÀY**, rồi chọn **Yes**. Không cần thoát game.
 
 ### Bước 6. Xem lại
 
@@ -86,6 +88,7 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 2. Trong OBS thêm nguồn **Trình duyệt** (Browser), dán đường dẫn vừa chép, đặt chiều rộng **1920** và chiều cao **1080**.
 3. Kéo nguồn này lên trên nguồn quay game.
 4. Bấm **Hiện trận mẫu 30 giây** để canh vị trí khi chưa vào trận. Muốn dời khối nào thì bấm **Chỉnh vị trí các khối**.
+5. Biểu đồ Timeline tắt sẵn. Muốn hiện thì đánh dấu ô **Biểu đồ Timeline** trong bảng Streamer.
 
 ![Bảng Streamer](hinh/streamer.jpg)
 
@@ -110,7 +113,7 @@ Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 ## Tool làm gì với game
 
 - Tool **chỉ đọc** dữ liệu của game đang chạy. Tool không sửa bộ nhớ, không chèn mã và không điều khiển game.
-- Trận chơi qua mạng được khóa tới khi trận kết thúc. Trong lúc chơi, tool không cho xem bản đồ hay dân số của đối thủ.
+- Trận chơi qua mạng được khóa tới khi trận kết thúc. Trong lúc chơi, tool không cho xem bản đồ hay tài nguyên của đối thủ. Overlay có biểu đồ Timeline của mọi người chơi, giống Timeline trong menu Achievements của game.
 - Mỗi nền tảng chơi mạng có quy định riêng về phần mềm chạy kèm. Hãy xem quy định trước khi dùng.
 
 ## Đây là bản thử nghiệm
