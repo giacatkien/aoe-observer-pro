@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.1
+By **Gia Cát Kiên** · v1.2
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -78,7 +78,7 @@ Trận vừa ghi nằm đầu danh sách:
 
 - **XEM LẠI**: xem cả bản đồ.
 - **POV**: xem như đang ngồi ở máy của từng người chơi.
-- **Chi tiết**: đội hình hai bên và các loại quân đã dùng.
+- **Chi tiết**: đội hình hai bên, các loại quân đã dùng và giờ kích đời 2, 3, 4 của từng người.
 
 Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
@@ -109,6 +109,16 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 **Báo lỗi ở đâu?** Mở mục [Issues](https://github.com/giacatkien/aoe-observer-pro/issues), ghi bạn dùng bản game nào và lỗi xảy ra lúc nào. Trang này công khai, nên xóa thông tin riêng trước khi gửi hình.
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
+
+## Có gì mới ở v1.2
+
+- **Ghi đều hơn**: 25 hình cho mỗi giây trong trận, kể cả khi chơi ở tốc độ nhanh hoặc ổ đĩa đang bận. Bản trước có thể mất hình ở những lúc này.
+- **Mở trận**: trang giới thiệu có đủ người chơi, quân và bản đồ ngay từ đầu. Trận mở lần đầu có thể phải chờ khoảng 2 giây.
+- **Chi tiết trận**: thêm giờ kích đời 2, 3, 4.
+- **Màu người chơi** khớp với màu quân trong game.
+- Bảng quân đang chọn ở màn xem lại nhỏ gọn hơn, đỡ che bản đồ.
+
+Trận đã ghi bằng bản cũ mà thiếu hình thì không khôi phục được.
 
 ## Tool làm gì với game
 

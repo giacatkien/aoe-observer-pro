@@ -47,6 +47,7 @@ Thanh điều khiển ở cạnh dưới giống hệt chế độ POV: thanh tu
 Nút vàng "Xem POV" ở góc phải đưa sang chế độ POV; mũi tên cạnh nút để chọn người chơi hoặc tầm nhìn.
 Phím: Space phát/dừng, J và L lùi/tới 5 giây, dấu phẩy và dấu chấm từng khung hình, - và + tốc độ, R phát lùi, M tiếng, H bảng số liệu (đầy đủ, thu gọn, ẩn), V vào POV, E mở timeline cả trận, C bật/tắt camera tự động.
 B bật/tắt map sáng (thấy cả vùng chưa khám phá), G bật/tắt sương mù. Sương mù mở đầu là của tất cả người chơi: chỉ tối chỗ không ai nhìn thấy, không giấu quân bên nào. Mũi tên cạnh nút "Xem POV" chọn sương mù của từng người, hoặc "Không che gì" để thấy hết.
+Mở trận: hiện ngay trang có bản đồ, người chơi và quân, rồi tự vào trận. Bấm phím hoặc chuột để vào luôn. Tool vẽ sẵn trang này cho 20 trận mới nhất; trận chưa vẽ thì chờ khoảng 2 giây.
 F1 hoặc dấu ?: bảng hướng dẫn phím tắt. Hai màn xem lại và POV đều có, kèm nút bấm trên thanh điều khiển.
 Bấm vào nhà, quân, dân, thú, mỏ hay cây: dưới chân có ô vuông trắng và thanh máu như trong game, góc dưới trái hiện bảng như trong game (máu, chỉ số, đang luyện hay nâng cấp gì, bao nhiêu phần trăm, các nút lệnh), của bất kỳ người chơi nào.
 F11: bật/tắt toàn màn hình không viền. Esc: thoát toàn màn hình. Giữ phím mũi tên: cuộn bản đồ. Lăn chuột: phóng to, thu nhỏ.
@@ -107,11 +108,12 @@ NHẬT KÝ KHI CÓ LỖI: E:\AOE-Recordings\auto_record.log và launcher-app.log
 
 XEM CHI TIẾT MỘT TRẬN
 Bấm "Chi tiết" ở dòng của trận (cạnh tam giác đỏ nếu có): hiện đội hình hai phe, nền văn minh, dân, số mất và hạ, các loại quân của mỗi người. Trỏ chuột vào hình quân để xem tên. Trận ghi bằng bản cũ có thể thiếu phe và số hạ.
+Mỗi người có giờ kích đời 2, 3, 4 (giờ trong trận, tính lúc bấm nâng đời). Trỏ chuột vào thì thấy cả lúc lên đời xong. Nâng dở rồi hủy thì không tính.
 
 DÙNG Ở MÁY KHÁC
 Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows 10 hoặc 11, 64-bit). Máy đó cần có Age of Empires (bản gốc, Rise of Rome, AOE1R hoặc AoE-HD). Không ghi được Definitive Edition.
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Trận lưu ở ổ E: hoặc D:, máy chỉ có ổ C: thì lưu trong thư mục Videos.
 
 BẢN QUYỀN
-AOE Observer Pro v1.1, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.2, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.
