@@ -2,28 +2,108 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
+**[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
+
 ![Màn xem lại](xem-lai.jpg)
 
-## Tải và cài
+## Hình ảnh
 
-1. Vào mục **Releases**, tải `AOE-Observer-Pro.exe`.
-2. Bấm đúp để mở. Lần đầu tool tự chép chương trình vào máy trong vài giây. Không cần cài thêm .NET.
-3. Mở game và vào trận. Tool tự ghi, hết trận tự lưu.
+| Launcher | Đang ghi trận |
+|:---:|:---:|
+| ![Launcher](hinh/launcher.jpg) | ![Đang ghi trận](hinh/dang-ghi.jpg) |
+| **Màn POV: xem như người đang chơi** | **Timeline cả trận** |
+| ![Màn POV](hinh/pov.jpg) | ![Timeline](hinh/timeline.jpg) |
+| **Giới thiệu trận trước khi xem** | **Chi tiết trận** |
+| ![Giới thiệu trận](hinh/gioi-thieu-tran.jpg) | ![Chi tiết trận](hinh/chi-tiet.jpg) |
 
-Cần Windows 10 hoặc 11 bản 64-bit và một bản Rise of Rome đã cài sẵn trên máy. Tool không kèm game.
+**Overlay cho OBS**
 
-File chưa có chữ ký số nên Windows có thể hiện bảng xanh "Windows protected your PC". Nếu bạn tải từ đúng trang này và mã SHA-256 khớp với mã ghi ở Releases thì bấm **More info**, rồi **Run anyway**.
+![Overlay cho OBS](hinh/overlay-obs.jpg)
 
-## Tính năng
+Hình chụp từ tool với các trận chơi với máy. Hình overlay ghép từ trận mẫu có sẵn trong tool. Bấm vào hình để xem lớn.
 
-- **Tự ghi trận** từ 1vs1 đến 4vs4, chơi một mình hoặc qua mạng.
-- **Xem lại**: tua, đổi tốc độ, camera tự động, bấm tên game thủ để tới nhà người đó, bật tắt sương mù, timeline cả trận.
-- **Màn POV**: xem như đang ngồi ở máy của từng người chơi.
-- **Chi tiết trận**: đội hình hai bên và các loại quân đã dùng.
-- **Cảnh báo can thiệp**: báo khi phát hiện dấu hiệu sửa game, đọc bằng giọng tiếng Việt.
-- **Overlay cho OBS**: bảng tên, tỷ số, timeline, khung camera và khung bản đồ.
+## Cài đặt từng bước
 
-Hướng dẫn đầy đủ nằm trong `HUONG-DAN.txt`.
+Cần Windows 10 hoặc 11 bản 64-bit và một bản Rise of Rome đã cài sẵn trên máy. Tool không kèm game và không cần cài thêm .NET.
+
+### Bước 1. Tải file
+
+Mở mục [Releases](https://github.com/giacatkien/aoe-observer-pro/releases/latest), kéo xuống phần **Assets**, bấm `AOE-Observer-Pro.exe`. Hai file "Source code" là do GitHub tự thêm, bạn không cần tải.
+
+![Chỗ bấm để tải file](hinh/buoc-1-tai-file.jpg)
+
+### Bước 2. Mở file
+
+Bấm đúp vào file vừa tải. File chưa có chữ ký số nên Windows có thể hiện bảng xanh **"Windows protected your PC"**. Nếu bạn tải từ đúng trang này thì bấm **More info**, rồi **Run anyway**.
+
+Muốn chắc file không bị thay đổi, mở PowerShell ở thư mục chứa file, chạy lệnh dưới rồi so với mã SHA-256 ghi ở Releases:
+
+```powershell
+Get-FileHash .\AOE-Observer-Pro.exe
+```
+
+### Bước 3. Chờ tool tự cài
+
+Lần đầu tool tự chép chương trình vào máy trong vài giây, rồi launcher tự mở. Bạn không phải chọn gì.
+
+![Màn khởi động](hinh/khoi-dong.jpg)
+
+### Bước 4. Xem các công tắc
+
+Khi launcher hiện **SẴN SÀNG GHI** là dùng được. Năm công tắc bên phải bật sẵn:
+
+- **Tự ghi trận**: vào trận là ghi, hết trận tự lưu.
+- **Khởi động cùng Windows**: tool chạy ẩn ở khay đồng hồ mỗi khi bật máy.
+- **Tự xóa trận quá 7 ngày**: chuyển vào Thùng rác. Bấm hình cái ghim ở trận nào thì trận đó được giữ lại.
+- **Mở xem lại khi hết trận**: trận vừa ghi tự bật lên.
+- **Cảnh báo can thiệp**: đọc to khi phát hiện dấu hiệu sửa game.
+
+![Launcher sẵn sàng ghi](hinh/launcher.jpg)
+
+### Bước 5. Vào trận
+
+Mở game và vào một trận như bình thường. Launcher chuyển sang **ĐANG GHI** kèm đồng hồ. Hết trận, ở bảng điểm bấm **Close** để lưu.
+
+![Launcher đang ghi](hinh/dang-ghi.jpg)
+
+Nếu launcher báo **CẦN CHO PHÉP**, game đang chạy bằng quyền quản trị viên. Bấm **CHO PHÉP GHI GAME NÀY**, rồi chọn **Yes** khi Windows hỏi.
+
+### Bước 6. Xem lại
+
+Trận vừa ghi nằm đầu danh sách:
+
+- **XEM LẠI**: xem cả bản đồ.
+- **POV**: xem như đang ngồi ở máy của từng người chơi.
+- **Chi tiết**: đội hình hai bên và các loại quân đã dùng.
+
+Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
+
+## Gắn overlay vào OBS
+
+1. Trong launcher bấm **Streamer**, bật **Overlay cho livestream**, rồi bấm **SAO CHÉP**.
+2. Trong OBS thêm nguồn **Trình duyệt** (Browser), dán đường dẫn vừa chép, đặt chiều rộng **1920** và chiều cao **1080**.
+3. Kéo nguồn này lên trên nguồn quay game.
+4. Bấm **Hiện trận mẫu 30 giây** để canh vị trí khi chưa vào trận. Muốn dời khối nào thì bấm **Chỉnh vị trí các khối**.
+
+![Bảng Streamer](hinh/streamer.jpg)
+
+## Cập nhật và gỡ
+
+- **Cập nhật**: tải bản mới ở Releases rồi mở file. Trận đã ghi và lựa chọn của bạn được giữ nguyên.
+- **Tắt hẳn**: bấm chuột phải vào biểu tượng ở khay đồng hồ, chọn **Thoát hẳn**. Dấu X chỉ ẩn launcher xuống khay.
+- **Gỡ**: tắt công tắc **Khởi động cùng Windows**, chọn **Thoát hẳn**, rồi xóa thư mục `%LOCALAPPDATA%\AOE Observer Pro`. Các trận đã ghi nằm ở thư mục riêng, không bị xóa theo.
+
+## Câu hỏi thường gặp
+
+**Các trận được lưu ở đâu?** Trong thư mục `AOE-Recordings` ở ổ E: hoặc D:. Máy chỉ có ổ C: thì lưu trong Videos. Bấm **Mở thư mục** trong launcher để tới thẳng đó.
+
+**Ghi được bản game nào?** Age of Empires bản gốc, Rise of Rome, AOE1R và AoE-HD, chơi một mình hoặc qua mạng. Không ghi được Definitive Edition.
+
+**Tool không tìm thấy game?** Mở game một lần là tool tự nhận ra.
+
+**Báo lỗi ở đâu?** Mở mục [Issues](https://github.com/giacatkien/aoe-observer-pro/issues), ghi bạn dùng bản game nào và lỗi xảy ra lúc nào. Trang này công khai, nên xóa thông tin riêng trước khi gửi hình.
+
+Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
 ## Tool làm gì với game
 
