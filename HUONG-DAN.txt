@@ -1,0 +1,112 @@
+﻿AOE Observer Pro - ghi và xem lại trận đấu (bản 2026-12-24, bản thử nghiệm, chưa nghiệm thu đủ 30 trận)
+
+LAUNCHER
+Mở "AOE-Observer-Pro.exe" (một tệp duy nhất, để đâu cũng được; lần đầu nó tự chép chương trình vào máy trong vài giây). Năm công tắc bên phải, bật sẵn, tự nhớ lựa chọn của bạn:
+- Tự ghi trận: vào trận là ghi (chơi một mình hoặc qua mạng), hết trận tự lưu, trận sau tự ghi thành tệp mới.
+- Khởi động cùng Windows: chạy ẩn ở khay đồng hồ. Không cần mở lại tệp này sau khi bật máy.
+- Tự xóa trận quá 7 ngày: chuyển vào Thùng rác, không xóa hẳn. Mỗi trận ghi rõ còn mấy ngày.
+  Bấm hình cái ghim để giữ lại một trận. Trận bạn tự đổi tên tệp, hoặc lấy lại từ Thùng rác, sẽ không bị tự xóa.
+  Bộ ghi raw cũ (thư mục Match-...) cũng tính là trận và cũng theo hạn 7 ngày.
+- Mở xem lại khi hết trận: trận vừa ghi tự bật lên. Nếu bạn đã vào ngay ván mới thì không bật, để khỏi che màn hình. Bấm chuột vào màn hình xem lại một lần rồi mới dùng phím tắt.
+- Cảnh báo can thiệp: trong lúc ghi, tool canh xem có phần mềm nào sửa game không. Tool cũng báo khi có người điều khiển thú hoang (hươu, voi, sư tử...), ra lệnh cho quân của người chơi khác (quân do máy chơi thì không phân biệt được nên không báo), hoặc xóa dân, quân, công trình không phải của họ (của máy chơi thì từ 3 cái trong 20 giây mới báo). Tự xóa quân của mình bằng phím Delete là hợp lệ nên không báo. Có thì đọc to thành tiếng và hiện bảng đỏ trong launcher; trận đó có tam giác đỏ dấu chấm than ngay trước thời lượng: bấm vào để xem ai can thiệp, làm gì, lúc nào, và bấm một dòng để mở xem lại đúng lúc đó. Tắt công tắc là ngừng canh ngay, kể cả đang giữa trận.
+  Phát hiện được: cộng tài nguyên, nhà ở, giới hạn dân, thức ăn ruộng bằng phần mềm (kể cả khi người khác trong trận làm); mở bản đồ, tắt sương mù, sửa mã game trên máy này; trainer đang mở trên máy này.
+  Không phát hiện được: người khác mở bản đồ trên máy của họ (việc đó không gửi gì sang máy bạn), và việc đổi nền văn minh hay bản đồ trong phòng chờ. Không báo gì không có nghĩa là chắc chắn không ai gian lận.
+  Phần này chỉ dùng cho Rise of Rome. Giọng đọc là giọng nữ tiếng Việt có sẵn trong ứng dụng, không cần cài gì thêm (giọng máy, tạo bằng VieNeu-TTS, giấy phép Apache-2.0). Giọng nói gọi "Bạn" hoặc "Người chơi số 2"; tên đầy đủ hiện trên màn hình. Muốn nghe thử thì tắt rồi bật công tắc này.
+Hai ô màu ở góc trên đổi nền than chì vàng hổ phách (mặc định) hoặc tím đêm. Cả hai là tông tối, dịu mắt.
+Nút Streamer cạnh "Kiểm tra hệ thống": overlay cho livestream, đúng bộ overlay gắn vào OBS trước đây, giờ nằm sẵn trong tool.
+  - Bật "Overlay cho livestream", bấm Sao chép, vào OBS thêm nguồn Trình duyệt (Browser), dán đường dẫn, rộng 1920, cao 1080. OBS nào đã gắn đường dẫn http://127.0.0.1:31998/overlay-stream từ trước thì không phải sửa gì.
+  - Tắt AOEOverlayStream.exe bản cũ đi, hai bản không chạy cùng lúc được. Mở launcher là overlay chạy, thoát hẳn launcher thì overlay tắt.
+  - Chín ô để bật tắt từng khối, OBS đổi ngay. "Chỉnh vị trí các khối" mở trang kéo thả trong trình duyệt, bấm Lưu thì OBS mới đổi. "Hiện trận mẫu 30 giây" để đặt chỗ khi chưa vào trận.
+  - Trận qua mạng: trong lúc chơi overlay chỉ có số của chính bạn, cùng tên và quân của mọi người. Biểu đồ Timeline đợi bạn rời trận rồi mới hiện, trong 1 phút, vì trong đó có dân số của đối thủ. Trận offline thì Timeline hiện suốt trận.
+  - Khung camera nằm cạnh Timeline, đúng tỷ lệ 16:9. Trong OBS kéo nguồn camera xuống dưới nguồn overlay, bấm chuột phải vào camera, chọn Biến đổi, Chỉnh sửa biến đổi: vị trí 1169 x 903, kích thước 315 x 177.
+  - Khung bản đồ nhỏ viền quanh bản đồ của game, có thứ, ngày và giờ của máy này, chỉ hiện khi đang trong trận. Khớp với game chạy 1024x768 phóng kín màn hình; độ phân giải khác thì kéo và phóng ở "Chỉnh vị trí các khối".
+  - Khối Tỷ số nằm trên cùng ở giữa, sát bảng tên người chơi: tên, tỷ số, VS, tỷ số, tên. Dưới chữ VS để trống cho dòng pop của game (F11). Điền tên hai bên trong bảng Streamer, bên trái là bên của bạn. Ai đầu hàng đầu tiên thì bên đó thua, bên kia được cộng 1; mỗi trận chỉ tính một lần. Chỉ tự tính trận mà tất cả đều là người thật: trận có máy (computer) và trận chơi một mình không tính.
+    Thoát trận khi chưa ai đầu hàng cũng tính là bạn thua, vì game báo với mọi người như vậy. Trận từ ba phe trở lên không tự tính. Cần sửa thì bấm dấu trừ, dấu cộng hoặc "Tỷ số về 0 – 0".
+    Sửa ngay trong OBS: menu Giá đỡ (Docks), chọn Giá đỡ trình duyệt tùy chỉnh (Custom Browser Docks), đặt tên bất kỳ, dán http://127.0.0.1:31998/ty-so rồi bấm Áp dụng. Bảng Tỷ số nằm luôn trong cửa sổ OBS, sửa ở đâu thì overlay và launcher cũng đổi theo.
+    Cách khác: bấm chuột phải vào nguồn overlay, chọn Tương tác (Interact), bấm vào tên để gõ, bấm vào số để cộng 1, chuột phải vào số để trừ 1.
+  - Bảng tên chỉ hiện khi hai phe bằng người nhau (1vs1 đến 4vs4). Trận lẻ người hoặc đánh tự do thì các khối khác vẫn hiện.
+Bấm dấu X chỉ ẩn launcher xuống khay đồng hồ để vẫn tự ghi. Muốn tắt: chuột phải biểu tượng ở khay, chọn "Thoát hẳn".
+
+GHI TRẬN
+1. Mở Age of Empires hoặc Rise of Rome, bản nào cũng được (tool tự tìm game đang chạy và thư mục của nó), vào một trận bất kỳ (1vs1 đến 8 người), chơi một mình hoặc qua mạng (LAN, XArena, EGO Play...).
+   Trận qua mạng: tệp ghi được khóa trong lúc chơi, hết trận mới hiện trong danh sách và xem được.
+2. Launcher báo "ĐANG GHI" kèm đồng hồ ngay khi trận bắt đầu. Ở bảng điểm cuối trận, bấm Close để hoàn tất tệp.
+Mỗi trận là MỘT tệp: E:\AOE-Recordings\Tran-<ngày-giờ>.aoerec (trận 8 người khoảng 3 MB mỗi phút), xem được ngay khi hết trận.
+Máy tắt đột ngột hoặc game văng: tệp vẫn xem được tới khoảng 4 giây cuối trước đó.
+Tool chỉ ĐỌC bộ nhớ game, không ghi vào game.
+Lưu ý: đừng gõ mã gian lận (ví dụ NO FOG). Game sẽ báo "sync error" và kết thúc trận.
+
+XEM LẠI
+Bấm XEM LẠI ở trận muốn xem để quan sát cả bản đồ.
+Khi mở trận có màn hình giới thiệu: tên, nước, đời, tài nguyên và quân cả trận của từng người, hình bản đồ kèm chỗ xuất phát, cỡ bản đồ, mỏ, cây, thú, cá.
+Bấm phím bất kỳ hoặc bấm chuột để vào ngay, không cần đợi. Trận ghi bằng bản mới còn hiện thêm kiểu bản đồ, độ khó và cách thắng.
+Danh sách trận chia theo cột: Tất cả, XArena, GPlay, Ego Play, Offline. Mỗi trận có logo nền tảng đã chơi; trận chơi một mình là Offline. Trận qua mạng mà không rõ nền tảng thì ghi "Qua mạng" và nằm trong Tất cả.
+Bấm POV ở trận muốn xem để vào thẳng chế độ POV (xem như người đang chơi). Chọn một trận rồi bấm phím V cũng vậy.
+Thanh điều khiển ở cạnh dưới giống hệt chế độ POV: thanh tua nhiều màu, đồng hồ, tốc độ 0,25x đến 16x, phát lùi, về đầu trận, -5s, +5s, từng khung hình, âm thanh, toàn màn hình.
+Nút vàng "Xem POV" ở góc phải đưa sang chế độ POV; mũi tên cạnh nút để chọn người chơi hoặc tầm nhìn.
+Phím: Space phát/dừng, J và L lùi/tới 5 giây, dấu phẩy và dấu chấm từng khung hình, - và + tốc độ, R phát lùi, M tiếng, H bảng số liệu (đầy đủ, thu gọn, ẩn), V vào POV, E mở timeline cả trận, C bật/tắt camera tự động.
+B bật/tắt map sáng (thấy cả vùng chưa khám phá), G bật/tắt sương mù. Sương mù mở đầu là của tất cả người chơi: chỉ tối chỗ không ai nhìn thấy, không giấu quân bên nào. Mũi tên cạnh nút "Xem POV" chọn sương mù của từng người, hoặc "Không che gì" để thấy hết.
+F1 hoặc dấu ?: bảng hướng dẫn phím tắt. Hai màn xem lại và POV đều có, kèm nút bấm trên thanh điều khiển.
+Bấm vào nhà, quân, dân, thú, mỏ hay cây: dưới chân có ô vuông trắng và thanh máu như trong game, góc dưới trái hiện bảng như trong game (máu, chỉ số, đang luyện hay nâng cấp gì, bao nhiêu phần trăm, các nút lệnh), của bất kỳ người chơi nào.
+F11: bật/tắt toàn màn hình không viền. Esc: thoát toàn màn hình. Giữ phím mũi tên: cuộn bản đồ. Lăn chuột: phóng to, thu nhỏ.
+Giữ chuột phải và kéo: di chuyển màn hình theo tay. Giữ chuột trái và kéo: quét chọn nhiều quân cùng lúc. Trên bản đồ nhỏ: bấm để tới chỗ đó, giữ và kéo thì màn hình đi theo, bấm đúp rồi kéo cũng được. Bấm một lần vào quân, công trình: chọn. Bấm chỗ trống: bỏ chọn.
+Chuyển nhanh sang nhà người khác: bấm tên người đó ở bảng GAME THỦ, ngay bên trái bản đồ nhỏ. Người đang xem được tô vàng, hai đội cách nhau một vạch. Cửa sổ hẹp dưới 1000 điểm thì bảng này ẩn đi.
+Trận có can thiệp: trên thanh điều khiển của cả Xem lại và POV có nút tam giác đỏ (phím W), thanh tua có vạch đỏ ở từng lúc. Bấm nút để xem ai, làm gì, lúc nào; bấm một dòng để tới lúc đó. Xem tới đoạn đó thì tool đọc cảnh báo, trừ khi bạn tắt tiếng. Cùng một người làm cùng một việc trong một phút thì chỉ đọc một lần.
+
+CAMERA TỰ ĐỘNG (MÀN XEM LẠI)
+Phím C hoặc nút "Camera tự động" cạnh nút Timeline (cửa sổ nhỏ thì là nút hình máy quay). Lần mở trận sau vẫn nhớ bạn đang bật hay tắt.
+- Ưu tiên chỗ giao tranh mạnh nhất. Trận đông người đánh nhau nhiều nơi cùng lúc thì chỉ xem được một nơi, nên có khi tới lúc trận đánh đã bắt đầu. Lúc yên thì lần lượt xem quân tiến, công trình mới, lên đời, quân mới và căn cứ của từng người chơi.
+- Mỗi lần đổi cảnh có một dòng nhỏ ở cạnh dưới báo đang xem gì. Tua tới đâu, camera tới đúng cảnh lúc đó.
+- Lăn chuột vẫn phóng to, thu nhỏ được. Tự kéo bản đồ, bấm bản đồ nhỏ, phím mũi tên hoặc phím 1 đến 8 thì camera tự động tắt để bạn tự xem; bấm C để bật lại.
+- Đang bật sương mù của một người thì chỉ xem việc liên quan tới người đó.
+
+TIMELINE CẢ TRẬN (CÓ Ở CẢ MÀN XEM LẠI VÀ POV)
+Phím E hoặc nút Timeline trên thanh điều khiển để mở và đóng. Esc cũng đóng.
+Mỗi người chơi một hàng: đường biểu diễn theo thời gian, dải màu báo đang ở đời nào, hình nhỏ báo lúc lên đời, xây công trình đầu tiên của mỗi loại, có loại quân mới, nâng cấp xong. Số "+3" cạnh hình nghĩa là lúc đó còn 3 việc nữa; đưa chuột vào để đọc hết.
+- Bấm hoặc kéo ở bất kỳ chỗ nào: tua tới lúc đó. Vạch vàng là lúc đang xem.
+- Bốn nút Quân đội, Nông dân, Tài nguyên, Công trình: chọn số liệu muốn so. Mọi hàng dùng chung một thang nên so được người này với người kia.
+- Hàng "Tổn thất": cột càng cao thì lúc đó mất càng nhiều. Bấm vào cột để tới ngay trước lúc giao tranh, đúng chỗ xảy ra.
+- Lăn chuột: phóng to một đoạn. Giữ chuột phải kéo: xem đoạn bên cạnh. Nút "Cả trận": trở lại toàn bộ.
+- Bấm tên người chơi: ở màn xem lại thì đưa bản đồ về căn cứ của người đó, ở POV thì chuyển sang góc nhìn của người đó.
+
+CHẾ ĐỘ POV (XEM NHƯ NGƯỜI ĐANG CHƠI)
+Đây là giao diện riêng: chính giữa là màn hình trong game của người đó (tài nguyên, bản đồ, bảng lệnh, bản đồ nhỏ), hai bên là thẻ của tối đa 8 người chơi, bên dưới là thanh điều khiển.
+Vào bằng nút POV trong launcher, nút "Xem POV" hoặc phím V trong màn xem lại. Ra bằng Esc, phím V hoặc nút "Thoát POV".
+- Chuyển người chơi: bấm thẻ của người đó, phím 1 đến 8, hoặc Tab / Shift+Tab.
+- Phát, dừng: Space, hoặc bấm vào màn hình game.
+- Tua: phím trái, phải (5 giây), Shift + trái, phải (30 giây), dấu phẩy và dấu chấm (từng khung hình), Home, End, hoặc kéo thanh thời gian.
+- Tốc độ: phím - và +, hoặc bấm 0,25x đến 16x.
+- Âm thanh: M bật/tắt, phím lên, xuống chỉnh âm lượng.
+- H hoặc bấm đúp: phóng to màn hình game. F11: toàn màn hình.
+- B: map sáng. G: sương mù. E: timeline cả trận. F1: bảng phím tắt.
+Hai cột bên cạnh cho biết về người đang xem: có bao nhiêu quân và là quân gì, đang nâng cấp công nghệ nào và được mấy phần trăm, đã nâng cấp những gì, đã hạ và đã mất bao nhiêu. Đưa chuột vào từng hình để xem tên.
+Con trỏ chuột: chỉ ghi được khi cửa sổ game đang ở trên cùng. Lúc người chơi chuyển sang cửa sổ khác, mũi tên mờ đi, đứng ở chỗ cuối cùng và có ghi "chuột ở ngoài game". Xem những người chơi khác: cũng thấy con trỏ, khung chọn quân, bấm nút, đặt nhà và dấu ra lệnh. Chuột của họ không có trong máy này, nên thao tác được dựng lại từ lệnh mà quân và nhà của họ thật sự nhận: đúng quân, đúng chỗ, đúng lúc; chỉ đường đi của con trỏ giữa hai lệnh là vẽ thêm. Màn hình ghi rõ "Dựng lại từ lệnh". Tệp cũ chưa lưu lệnh thì dựng từ diễn biến trận, kém chính xác hơn. Số đã hạ chỉ có trong trận ghi từ bản này.
+Người chơi thật trên máy ghi: khung nhìn, con trỏ chuột, quân đang chọn và âm thanh là dữ liệu thật, có trong tệp ghi từ bản 2026-12-23. Tệp cũ hơn không có, nên dùng camera tự động.
+Người chơi khác: khung nhìn tự đến chỗ người đó đang ra lệnh. Màn hình ghi rõ đang xem loại nào.
+Nút Chat cạnh Diplomacy, nút Chat trên thanh điều khiển, phím C hoặc Enter: danh sách tin chat của cả trận. Bấm vào một tin thì tới đúng lúc đó.
+Trong trận ghi từ bản này, POV của người chơi thật còn có đúng những gì người đó thấy:
+- Nút lệnh của nhà và quân, bảng xây dựng đang mở, số đang chờ huấn luyện và phần trăm (đồng hồ cát), số hàng ở bến cảng.
+- Hình bóng ngôi nhà sắp đặt và dãy tường đang kéo (đỏ là không đặt được), khung kéo chọn quân, dấu lệnh trên đất, số nhóm quân.
+- Trận có đồng minh: thấy cả vùng đồng minh đang nhìn, đúng như game khi hai bên đã có kỹ thuật Writing.
+- Dòng gợi ý, thông báo, chat, điểm số, đồng hồ, dân số và đếm ngược kỳ quan; hình con trỏ theo từng việc.
+Các trận ghi trước bản này không có những phần đó và không thể thêm vào sau.
+Chưa ghi được: ô đang gõ chat. Lính vừa bị thầy tu cải đạo có thể hiện chỉ số theo chủ mới.
+
+ÂM THANH
+Trong màn quan sát: nút loa trên thanh điều khiển hoặc phím M để bật/tắt, kéo thanh bên cạnh để chỉnh âm lượng. Nút tai nghe: chọn nghe theo người chơi nào.
+Tiếng lấy từ chính thư mục game và phát theo luật của game: nghe thấy thứ đang ở trên màn hình của người đó và sát ngoài mép, đúng như đo được trong game.
+Có tiếng ở tốc độ từ 0,5x đến 4x khi chạy tới; tua, chạy lùi hoặc nhanh hơn thì im.
+Các bản ghi cũ (.aoeobs, .aoematch) vẫn mở được.
+
+HÌNH ẢNH
+Tệp mới lưu đúng khung hoạt ảnh game đang vẽ cho từng vật thể, 25 lần mỗi giây, nên không còn suy đoán bước chân.
+Vật thể không đọc được chắc chắn ở một nhịp sẽ được đánh dấu trong tệp, không bịa dữ liệu.
+
+NHẬT KÝ KHI CÓ LỖI: E:\AOE-Recordings\auto_record.log và launcher-app.log
+
+XEM CHI TIẾT MỘT TRẬN
+Bấm "Chi tiết" ở dòng của trận (cạnh tam giác đỏ nếu có): hiện đội hình hai phe, nền văn minh, dân, số mất và hạ, các loại quân của mỗi người. Trỏ chuột vào hình quân để xem tên. Trận ghi bằng bản cũ có thể thiếu phe và số hạ.
+
+DÙNG Ở MÁY KHÁC
+Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows 10 hoặc 11, 64-bit). Máy đó cần có Age of Empires (bản gốc, Rise of Rome, AOE1R hoặc AoE-HD). Không ghi được Definitive Edition.
+Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Trận lưu ở ổ E: hoặc D:, máy chỉ có ổ C: thì lưu trong thư mục Videos.
