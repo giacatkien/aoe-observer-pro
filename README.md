@@ -2,6 +2,8 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
+by **Gia Cát Kiên**
+
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
 ![Màn xem lại](xem-lai.jpg)
@@ -120,3 +122,7 @@ Tool chưa được kiểm tra trên đủ nhiều máy và nhiều trận, nên
 Đây là dự án của người hâm mộ, không thuộc và không được Microsoft bảo trợ. Age of Empires là nhãn hiệu của Microsoft. Tên và logo của các nền tảng chơi mạng thuộc về chủ sở hữu của chúng.
 
 Chữ Space Grotesk, Oswald, Inter và Roboto Condensed theo giấy phép SIL OFL. Giọng đọc tạo bằng VieNeu-TTS, giấy phép Apache-2.0. Chương trình dùng .NET của Microsoft, giấy phép MIT.
+
+## Bản quyền
+
+Bản quyền © 2026 **Gia Cát Kiên**. Các phần của bên thứ ba nêu ở mục Ghi nhận thuộc về chủ sở hữu của chúng.

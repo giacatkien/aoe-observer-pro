@@ -110,3 +110,7 @@ Bấm "Chi tiết" ở dòng của trận (cạnh tam giác đỏ nếu có): hi
 DÙNG Ở MÁY KHÁC
 Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows 10 hoặc 11, 64-bit). Máy đó cần có Age of Empires (bản gốc, Rise of Rome, AOE1R hoặc AoE-HD). Không ghi được Definitive Edition.
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Trận lưu ở ổ E: hoặc D:, máy chỉ có ổ C: thì lưu trong thư mục Videos.
+
+BẢN QUYỀN
+AOE Observer Pro, bản quyền © 2026 Gia Cát Kiên.
+Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.
