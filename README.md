@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.7
+By **Gia Cát Kiên** · v1.8
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -15,7 +15,7 @@ By **Gia Cát Kiên** · v1.7
 | Launcher | Đang ghi trận |
 |:---:|:---:|
 | ![Launcher](hinh/launcher.jpg) | ![Đang ghi trận](hinh/dang-ghi.jpg) |
-| **Màn POV: xem như người đang chơi** | **Timeline cả trận** |
+| **Màn POV: xem như người đang chơi** | **Timeline hiện dần theo trận** |
 | ![Màn POV](hinh/pov.jpg) | ![Timeline](hinh/timeline.jpg) |
 | **Giới thiệu trận trước khi xem** | **Chi tiết trận** |
 | ![Giới thiệu trận](hinh/gioi-thieu-tran.jpg) | ![Chi tiết trận](hinh/chi-tiet.jpg) |
@@ -93,7 +93,7 @@ Trận vừa ghi nằm đầu danh sách:
 - **Cả team**: khi đang xem trận đánh team, bấm phím **D** để thấy màn hình của mọi người cùng phe.
 - **Chi tiết**: đội hình hai bên, các loại quân đã dùng và giờ kích đời 2, 3, 4 của từng người.
 
-Trong lúc xem, bấm **F1** để hiện bảng phím tắt, bấm **E** để hiện Timeline cả trận. Xem xong thì bấm nút **X** màu đỏ ở cuối thanh dưới để đóng.
+Trong lúc xem, bấm **F1** để hiện bảng phím tắt, bấm **E** để hiện Timeline. Xem xong thì bấm nút **X** màu đỏ ở cuối thanh dưới để đóng.
 
 ## Gắn overlay vào OBS
 
@@ -133,12 +133,19 @@ Tóm tắt các bước:
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.7
+## Có gì mới ở v1.8
+
+- **Timeline hiện dần theo trận**: biểu đồ chỉ có từ đầu trận tới lúc đang xem, trận chạy tới đâu thì dài thêm tới đó, giống trong game. Vạch lên đời hiện ra đúng lúc người chơi lên đời, nên không còn lộ trước diễn biến.
+- **Tua bằng Timeline**: bấm hoặc kéo trên biểu đồ để quay lại lúc đã qua. Muốn tua tới phía trước thì dùng thanh thời gian ở dưới.
+
+<details><summary>v1.7</summary>
 
 - **Timeline giống trong game**: biểu đồ dân số chia theo màu từng người chơi, có vạch lên đời, hiện thành khung lớn giữa màn hình. Có ở cả màn xem lại, POV và Cả team. Bật tắt bằng phím **E**.
 - **Tua bằng Timeline**: bấm hoặc kéo trên biểu đồ để tới đúng lúc muốn xem.
 - **Luôn toàn màn hình khi xem lại**: phím **Esc** không còn thu về cửa sổ.
 - **Nút X màu đỏ** ở cuối thanh dưới để đóng trận đang xem.
+
+</details>
 
 <details><summary>v1.6</summary>
 
