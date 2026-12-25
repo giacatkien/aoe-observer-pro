@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.6
+By **Gia Cát Kiên** · v1.7
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -93,7 +93,7 @@ Trận vừa ghi nằm đầu danh sách:
 - **Cả team**: khi đang xem trận đánh team, bấm phím **D** để thấy màn hình của mọi người cùng phe.
 - **Chi tiết**: đội hình hai bên, các loại quân đã dùng và giờ kích đời 2, 3, 4 của từng người.
 
-Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
+Trong lúc xem, bấm **F1** để hiện bảng phím tắt, bấm **E** để hiện Timeline cả trận. Xem xong thì bấm nút **X** màu đỏ ở cuối thanh dưới để đóng.
 
 ## Gắn overlay vào OBS
 
@@ -133,13 +133,22 @@ Tóm tắt các bước:
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.6
+## Có gì mới ở v1.7
+
+- **Timeline giống trong game**: biểu đồ dân số chia theo màu từng người chơi, có vạch lên đời, hiện thành khung lớn giữa màn hình. Có ở cả màn xem lại, POV và Cả team. Bật tắt bằng phím **E**.
+- **Tua bằng Timeline**: bấm hoặc kéo trên biểu đồ để tới đúng lúc muốn xem.
+- **Luôn toàn màn hình khi xem lại**: phím **Esc** không còn thu về cửa sổ.
+- **Nút X màu đỏ** ở cuối thanh dưới để đóng trận đang xem.
+
+<details><summary>v1.6</summary>
 
 - **Xem cả team trên một màn**: trận đánh team có thêm nút **Cả team** (phím **D**), hiện màn hình của mọi người cùng phe cạnh nhau. Có ở cả màn xem lại và POV.
 - **Chọn độ phân giải khi xem POV**: bấm nút cạnh tên người chơi hoặc phím **S**. Trận chơi bản HD xem được theo khung 1024×768 như bản thường, và ngược lại.
 - **Tốc độ giống trong game**: 2× khi xem lại chạy bằng 2.0 lúc chơi, kể cả trận qua mạng.
 - **Sửa bản đồ nhỏ** bị mất khi xem POV trận chơi bản HD.
 - **Sửa lỗi POV có thể tự tắt** khi xem lâu.
+
+</details>
 
 <details><summary>v1.5</summary>
 

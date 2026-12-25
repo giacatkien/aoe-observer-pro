@@ -48,7 +48,7 @@ Khi mở trận có màn hình giới thiệu: tên, nước, đời, tài nguy�
 Bấm phím bất kỳ hoặc bấm chuột để vào ngay, không cần đợi. Trận ghi bằng bản mới còn hiện thêm kiểu bản đồ, độ khó và cách thắng.
 Danh sách trận chia theo cột: Tất cả, XArena, GPlay, Ego Play, Offline. Mỗi trận có logo nền tảng đã chơi; trận chơi một mình là Offline. Trận qua mạng mà không rõ nền tảng thì ghi "Qua mạng" và nằm trong Tất cả.
 Bấm POV ở trận muốn xem để vào thẳng chế độ POV (xem như người đang chơi). Chọn một trận rồi bấm phím V cũng vậy.
-Thanh điều khiển ở cạnh dưới giống hệt chế độ POV: thanh tua nhiều màu, đồng hồ, tốc độ 0,25x đến 16x, phát lùi, về đầu trận, -5s, +5s, từng khung hình, âm thanh, toàn màn hình.
+Thanh điều khiển ở cạnh dưới giống hệt chế độ POV: thanh tua nhiều màu, đồng hồ, tốc độ 0,25x đến 16x, phát lùi, về đầu trận, -5s, +5s, từng khung hình, âm thanh, nút X để đóng trận.
 Tốc độ tính theo game: 2x chạy bằng 2.0 trong chính trận đó. Trận qua mạng phải chờ mạng nên 2.0 có thể chậm hơn 2 giây trận mỗi giây, xem lại cũng chậm đúng như vậy. Trận mạng ghi bằng bản trước v1.6 thì tính gần đúng theo độ dài cả trận; trận quá ngắn hoặc tạm dừng lâu thì không tính được, 1x là một giây trận mỗi giây.
 Nút vàng "Xem POV" ở góc phải đưa sang chế độ POV; mũi tên cạnh nút để chọn người chơi hoặc tầm nhìn.
 Phím: Space phát/dừng, J và L lùi/tới 5 giây, dấu phẩy và dấu chấm từng khung hình, - và + tốc độ, R phát lùi, M tiếng, H bảng số liệu (đầy đủ, thu gọn, ẩn), V vào POV, E mở timeline cả trận, C bật/tắt camera tự động.
@@ -56,7 +56,7 @@ B bật/tắt map sáng (thấy cả vùng chưa khám phá), G bật/tắt sư�
 Mở trận: hiện ngay trang có bản đồ, người chơi và quân, rồi tự vào trận và chạy luôn, không phải bấm phát. Bấm phím hoặc chuột để vào ngay. Tool vẽ sẵn trang này cho 20 trận mới nhất; trận chưa vẽ thì chờ khoảng 2 giây.
 F1 hoặc dấu ?: bảng hướng dẫn phím tắt. Hai màn xem lại và POV đều có, kèm nút bấm trên thanh điều khiển.
 Bấm vào nhà, quân, dân, thú, mỏ hay cây: dưới chân có ô vuông trắng và thanh máu như trong game, góc dưới trái hiện bảng như trong game (máu, chỉ số, đang luyện hay nâng cấp gì, bao nhiêu phần trăm, các nút lệnh), của bất kỳ người chơi nào.
-F11: bật/tắt toàn màn hình không viền. Esc: thoát toàn màn hình. Giữ phím mũi tên: cuộn bản đồ. Lăn chuột: phóng to, thu nhỏ.
+Trận luôn mở toàn màn hình. Nút X màu đỏ ở góc phải của thanh điều khiển: đóng trận xem lại (có ở cả POV). Esc không thu nhỏ màn hình nữa; muốn xem trong cửa sổ thì bấm F11, bấm lần nữa để trở lại. Giữ phím mũi tên: cuộn bản đồ. Lăn chuột: phóng to, thu nhỏ.
 Giữ chuột phải và kéo: di chuyển màn hình theo tay. Giữ chuột trái và kéo: quét chọn nhiều quân cùng lúc. Trên bản đồ nhỏ: bấm để tới chỗ đó, giữ và kéo thì màn hình đi theo, bấm đúp rồi kéo cũng được. Bấm một lần vào quân, công trình: chọn. Bấm chỗ trống: bỏ chọn.
 Chuyển nhanh sang nhà người khác: bấm tên người đó ở bảng GAME THỦ, ngay bên trái bản đồ nhỏ. Người đang xem được tô vàng, hai đội cách nhau một vạch. Cửa sổ hẹp dưới 1000 điểm thì bảng này ẩn đi.
 Trận có can thiệp: trên thanh điều khiển của cả Xem lại và POV có nút tam giác đỏ (phím W), thanh tua có vạch đỏ ở từng lúc. Bấm nút để xem ai, làm gì, lúc nào; bấm một dòng để tới lúc đó. Xem tới đoạn đó thì tool đọc cảnh báo, trừ khi bạn tắt tiếng. Cùng một người làm cùng một việc trong một phút thì chỉ đọc một lần.
@@ -69,13 +69,10 @@ Phím C hoặc nút "Camera tự động" cạnh nút Timeline (cửa sổ nhỏ
 - Đang bật sương mù của một người thì chỉ xem việc liên quan tới người đó.
 
 TIMELINE CẢ TRẬN (CÓ Ở CẢ MÀN XEM LẠI VÀ POV)
-Phím E hoặc nút Timeline trên thanh điều khiển để mở và đóng. Esc cũng đóng.
-Mỗi người chơi một hàng: đường biểu diễn theo thời gian, dải màu báo đang ở đời nào, hình nhỏ báo lúc lên đời, xây công trình đầu tiên của mỗi loại, có loại quân mới, nâng cấp xong. Số "+3" cạnh hình nghĩa là lúc đó còn 3 việc nữa; đưa chuột vào để đọc hết.
-- Bấm hoặc kéo ở bất kỳ chỗ nào: tua tới lúc đó. Vạch vàng là lúc đang xem.
-- Bốn nút Quân đội, Nông dân, Tài nguyên, Công trình: chọn số liệu muốn so. Mọi hàng dùng chung một thang nên so được người này với người kia.
-- Hàng "Tổn thất": cột càng cao thì lúc đó mất càng nhiều. Bấm vào cột để tới ngay trước lúc giao tranh, đúng chỗ xảy ra.
-- Lăn chuột: phóng to một đoạn. Giữ chuột phải kéo: xem đoạn bên cạnh. Nút "Cả trận": trở lại toàn bộ.
-- Bấm tên người chơi: ở màn xem lại thì đưa bản đồ về căn cứ của người đó, ở POV thì chuyển sang góc nhìn của người đó.
+Phím E hoặc nút Timeline trên thanh điều khiển để mở và đóng. Esc cũng đóng. Timeline hiện giữa màn hình, trận vẫn chạy phía sau.
+Biểu đồ giống Timeline trong overlay và trong menu Achievements của game: mỗi người một dải màu, dải càng dày thì người đó càng đông dân số so với cả trận. Số phía trên là tổng dân số của mọi người, số phía dưới là thời gian (giờ:phút).
+- Vạch đen có chữ Đời Công cụ, Đời Đồng, Đời Sắt: lúc người đó lên đời. Bấm vào chữ để tới đúng lúc đó.
+- Bấm hoặc kéo ở bất kỳ chỗ nào: tua tới lúc đó. Vạch trắng là lúc đang xem.
 
 CHẾ ĐỘ POV (XEM NHƯ NGƯỜI ĐANG CHƠI)
 Đây là giao diện riêng: chính giữa là màn hình trong game của người đó (tài nguyên, bản đồ, bảng lệnh, bản đồ nhỏ), hai bên là thẻ của tối đa 8 người chơi, bên dưới là thanh điều khiển.
@@ -85,7 +82,7 @@ Vào bằng nút POV trong launcher, nút "Xem POV" hoặc phím V trong màn xe
 - Tua: phím trái, phải (5 giây), Shift + trái, phải (30 giây), dấu phẩy và dấu chấm (từng khung hình), Home, End, hoặc kéo thanh thời gian.
 - Tốc độ: phím - và +, hoặc bấm 0,25x đến 16x.
 - Âm thanh: M bật/tắt, phím lên, xuống chỉnh âm lượng.
-- H hoặc bấm đúp: phóng to màn hình game. F11: toàn màn hình.
+- H hoặc bấm đúp: phóng to màn hình game. Nút X ở góc phải: đóng trận xem lại.
 - B: map sáng. G: sương mù. E: timeline cả trận. F1: bảng phím tắt.
 - Độ phân giải: nút cạnh tên người chơi trên thanh điều khiển, hoặc phím S. Trận chơi bản HD vẫn xem được theo khung 1024x768 như bản thường, và ngược lại. "Như người chơi" là đúng cỡ màn hình lúc chơi. Tool hỏi một lần khi bạn vào POV lần đầu và nhớ lựa chọn cho các trận sau.
   Khi chọn khung nhỏ hơn màn hình thật, khung tự trôi theo con trỏ chuột của người chơi. Quân, nhà, con trỏ và nút bấm vẫn đúng chỗ như lúc chơi.
@@ -126,5 +123,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Lần đầu mở, tool hỏi lưu bản ghi ở đâu; chọn một ổ trong danh sách hoặc bấm Thư mục khác rồi bấm Lưu ở đây.
 
 BẢN QUYỀN
-AOE Observer Pro v1.6, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.7, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.
