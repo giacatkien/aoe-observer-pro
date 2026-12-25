@@ -32,6 +32,8 @@ Bấm dấu X chỉ ẩn launcher xuống khay đồng hồ để vẫn tự ghi
 GHI TRẬN
 1. Mở Age of Empires hoặc Rise of Rome, bản nào cũng được (tool tự tìm game đang chạy và thư mục của nó), vào một trận bất kỳ (1vs1 đến 8 người), chơi một mình hoặc qua mạng (LAN, XArena, EGO Play...).
    Mỗi lần mở tool, Windows hỏi quyền quản trị cho bộ ghi một lần: chọn Yes. Nhờ vậy game chạy bằng quyền quản trị (như qua XArena) cũng ghi được ngay, không phải ra ngoài bấm cho phép. Chọn No thì tool vẫn ghi được các game chạy bình thường. Khi tool tự khởi động cùng Windows, bảng hỏi có thể nằm dưới thanh tác vụ, là biểu tượng cái khiên nhấp nháy.
+   Không muốn bấm Yes mỗi lần: bật "Không hỏi quyền quản trị" trong launcher rồi chọn Yes một lần. Từ đó mở máy là bộ ghi tự chạy bằng quyền quản trị, Windows không hỏi nữa. Bộ ghi dùng quyền này nằm trong C:\Program Files\AOE Observer Pro, phần mềm thường không sửa được. Cài phiên bản mới hoặc đổi chỗ lưu thì Windows hỏi lại một lần.
+   Trước khi xóa hẳn tool khỏi máy, hãy tắt mục này để gỡ sạch bản trong Program Files và tác vụ của Windows.
    Trận qua mạng: tệp ghi được khóa trong lúc chơi, hết trận mới hiện trong danh sách và xem được.
 2. Launcher báo "ĐANG GHI" kèm đồng hồ ngay khi trận bắt đầu. Ở bảng điểm cuối trận, bấm Close để hoàn tất tệp.
 Mỗi trận là MỘT tệp: E:\AOE-Recordings\Tran-<ngày-giờ>.aoerec (trận 8 người khoảng 3 MB mỗi phút), xem được ngay khi hết trận.
@@ -117,5 +119,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Lần đầu mở, tool hỏi lưu bản ghi ở đâu; chọn một ổ trong danh sách hoặc bấm Thư mục khác rồi bấm Lưu ở đây.
 
 BẢN QUYỀN
-AOE Observer Pro v1.3, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.4, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.

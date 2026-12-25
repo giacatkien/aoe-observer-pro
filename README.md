@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.3
+By **Gia Cát Kiên** · v1.4
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -50,19 +50,21 @@ Lần đầu tool tự chép chương trình vào máy trong vài giây, rồi l
 
 ![Chọn chỗ lưu trận](hinh/cho-luu.jpg)
 
-Khi launcher mở, Windows hỏi quyền quản trị cho bộ ghi. Bấm **Yes** để ghi được cả các game chạy bằng quyền quản trị, ví dụ game mở qua XArena. Windows hỏi lại mỗi lần bạn mở tool.
+Khi launcher mở, Windows hỏi quyền quản trị cho bộ ghi. Bấm **Yes** để ghi được cả các game chạy bằng quyền quản trị, ví dụ game mở qua XArena. Windows hỏi lại mỗi lần bạn mở tool, trừ khi bạn bật **Không hỏi quyền quản trị** ở bước 4.
 
 ![Màn khởi động](hinh/khoi-dong.jpg)
 
 ### Bước 4. Xem các công tắc
 
-Khi launcher hiện **SẴN SÀNG GHI** là dùng được. Năm công tắc bên phải bật sẵn:
+Khi launcher hiện **SẴN SÀNG GHI** là dùng được. Năm trong sáu công tắc bên phải bật sẵn:
 
 - **Tự ghi trận**: vào trận là ghi, hết trận tự lưu.
 - **Khởi động cùng Windows**: tool chạy ẩn ở khay đồng hồ mỗi khi bật máy.
 - **Tự xóa trận quá 7 ngày**: chuyển vào Thùng rác. Bấm hình cái ghim ở trận nào thì trận đó được giữ lại.
 - **Mở xem lại khi hết trận**: trận vừa ghi tự bật lên.
 - **Cảnh báo can thiệp**: đọc to khi phát hiện dấu hiệu sửa game.
+
+Công tắc thứ sáu, **Không hỏi quyền quản trị**, tắt sẵn. Bật lên thì Windows hỏi một lần, từ đó bộ ghi chạy bằng quyền quản trị mà không hỏi lại. Tool làm việc này bằng cách đặt bộ ghi trong `C:\Program Files\AOE Observer Pro` và tạo một tác vụ của Windows chỉ chạy đúng bộ ghi đó. Máy đã nhiễm mã độc thì mã độc có thể lợi dụng tác vụ này, nên chỉ bật trên máy bạn tin tưởng. Windows hỏi lại một lần khi bạn đổi chỗ lưu hoặc cài phiên bản có bộ ghi mới.
 
 ![Launcher sẵn sàng ghi](hinh/launcher.jpg)
 
@@ -98,7 +100,7 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
 - **Cập nhật**: tải bản mới ở Releases rồi mở file. Trận đã ghi và lựa chọn của bạn được giữ nguyên.
 - **Tắt hẳn**: bấm chuột phải vào biểu tượng ở khay đồng hồ, chọn **Thoát hẳn**. Dấu X chỉ ẩn launcher xuống khay.
-- **Gỡ**: tắt công tắc **Khởi động cùng Windows**, chọn **Thoát hẳn**, rồi xóa thư mục `%LOCALAPPDATA%\AOE Observer Pro`. Các trận đã ghi nằm ở thư mục riêng, không bị xóa theo.
+- **Gỡ**: tắt hai công tắc **Không hỏi quyền quản trị** và **Khởi động cùng Windows**, chọn **Thoát hẳn**, rồi xóa thư mục `%LOCALAPPDATA%\AOE Observer Pro`. Các trận đã ghi nằm ở thư mục riêng, không bị xóa theo.
 
 ## Câu hỏi thường gặp
 
@@ -112,7 +114,12 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.3
+## Có gì mới ở v1.4
+
+- **Không phải bấm Yes mỗi lần mở máy**: bật công tắc **Không hỏi quyền quản trị**, Windows hỏi một lần rồi thôi. Công tắc này tắt sẵn.
+- **Hình nền mới** ở màn khởi động và launcher, do Gia Cát Kiên thiết kế.
+
+<details><summary>v1.3</summary>
 
 - **Vào xem là trận chạy luôn**, cả ở màn xem lại lẫn POV, không phải bấm phát.
 - **Đoạn đầu trận mượt hơn**: sửa lỗi hình bị giật và quân đứng rồi nhảy trong những giây đầu.
@@ -120,6 +127,8 @@ Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 - Màn chi tiết trận gọn hơn.
 
 Những chỗ mà lúc ghi bị thiếu hình thì khi xem quân vẫn nhảy.
+
+</details>
 
 <details><summary>v1.2</summary>
 
