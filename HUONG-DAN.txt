@@ -14,8 +14,10 @@ Mở "AOE-Observer-Pro.exe" (một tệp duy nhất, để đâu cũng được;
   Phát hiện được: cộng tài nguyên, nhà ở, giới hạn dân, thức ăn ruộng bằng phần mềm (kể cả khi người khác trong trận làm); mở bản đồ, tắt sương mù, sửa mã game trên máy này; trainer đang mở trên máy này.
   Không phát hiện được: người khác mở bản đồ trên máy của họ (việc đó không gửi gì sang máy bạn), và việc đổi nền văn minh hay bản đồ trong phòng chờ. Không báo gì không có nghĩa là chắc chắn không ai gian lận.
   Phần này chỉ dùng cho Rise of Rome. Giọng đọc là giọng nữ tiếng Việt có sẵn trong ứng dụng, không cần cài gì thêm (giọng máy, tạo bằng VieNeu-TTS, giấy phép Apache-2.0). Giọng nói gọi "Bạn" hoặc "Người chơi số 2"; tên đầy đủ hiện trên màn hình. Muốn nghe thử thì tắt rồi bật công tắc này.
+Lần đầu mở launcher có phần hướng dẫn từng bước: chỗ đang nói sáng lên, bấm Tiếp để đi tiếp, Bỏ qua (hoặc Esc) để thôi. Muốn xem lại thì bấm dấu ? ở góc trên.
 Hai ô màu ở góc trên đổi nền than chì vàng hổ phách (mặc định) hoặc tím đêm. Cả hai là tông tối, dịu mắt.
 Nút Streamer cạnh "Kiểm tra hệ thống": overlay cho livestream, đúng bộ overlay gắn vào OBS trước đây, giờ nằm sẵn trong tool.
+  - Lần đầu mở bảng này có hướng dẫn 10 bước, kèm hình các chỗ cần bấm trong OBS, và báo khi OBS đã nhận overlay. Xem lại bằng nút "Hướng dẫn gắn vào OBS".
   - Bật "Overlay cho livestream", bấm Sao chép, vào OBS thêm nguồn Trình duyệt (Browser), dán đường dẫn, rộng 1920, cao 1080. OBS nào đã gắn đường dẫn http://127.0.0.1:31998/overlay-stream từ trước thì không phải sửa gì.
   - Tắt AOEOverlayStream.exe bản cũ đi, hai bản không chạy cùng lúc được. Mở launcher là overlay chạy, thoát hẳn launcher thì overlay tắt.
   - Chín ô để bật tắt từng khối, OBS đổi ngay. "Chỉnh vị trí các khối" mở trang kéo thả trong trình duyệt, bấm Lưu thì OBS mới đổi. "Hiện trận mẫu 30 giây" để đặt chỗ khi chưa vào trận.
@@ -24,8 +26,7 @@ Nút Streamer cạnh "Kiểm tra hệ thống": overlay cho livestream, đúng b
   - Khung bản đồ nhỏ viền quanh bản đồ của game, có thứ, ngày và giờ của máy này, chỉ hiện khi đang trong trận. Khớp với game chạy 1024x768 phóng kín màn hình; độ phân giải khác thì kéo và phóng ở "Chỉnh vị trí các khối".
   - Khối Tỷ số nằm trên cùng ở giữa, sát bảng tên người chơi: tên, tỷ số, VS, tỷ số, tên. Dưới chữ VS để trống cho dòng pop của game (F11). Điền tên hai bên trong bảng Streamer, bên trái là bên của bạn. Ai đầu hàng đầu tiên thì bên đó thua, bên kia được cộng 1; mỗi trận chỉ tính một lần. Chỉ tự tính trận mà tất cả đều là người thật: trận có máy (computer) và trận chơi một mình không tính.
     Thoát trận khi chưa ai đầu hàng cũng tính là bạn thua, vì game báo với mọi người như vậy. Trận từ ba phe trở lên không tự tính. Cần sửa thì bấm dấu trừ, dấu cộng hoặc "Tỷ số về 0 – 0".
-    Sửa ngay trong OBS: menu Giá đỡ (Docks), chọn Giá đỡ trình duyệt tùy chỉnh (Custom Browser Docks), đặt tên bất kỳ, dán http://127.0.0.1:31998/ty-so rồi bấm Áp dụng. Bảng Tỷ số nằm luôn trong cửa sổ OBS, sửa ở đâu thì overlay và launcher cũng đổi theo.
-    Cách khác: bấm chuột phải vào nguồn overlay, chọn Tương tác (Interact), bấm vào tên để gõ, bấm vào số để cộng 1, chuột phải vào số để trừ 1.
+    Sửa ngay trong OBS: bấm chuột phải vào nguồn overlay, chọn Tương tác (Interact), bấm vào tên để gõ, bấm vào số để cộng 1, chuột phải vào số để trừ 1.
   - Bảng tên chỉ hiện khi hai phe bằng người nhau (1vs1 đến 4vs4). Trận lẻ người hoặc đánh tự do thì các khối khác vẫn hiện.
 Bấm dấu X chỉ ẩn launcher xuống khay đồng hồ để vẫn tự ghi. Muốn tắt: chuột phải biểu tượng ở khay, chọn "Thoát hẳn".
 
@@ -119,5 +120,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Lần đầu mở, tool hỏi lưu bản ghi ở đâu; chọn một ổ trong danh sách hoặc bấm Thư mục khác rồi bấm Lưu ở đây.
 
 BẢN QUYỀN
-AOE Observer Pro v1.4, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.5, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.

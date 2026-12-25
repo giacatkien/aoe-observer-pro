@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.4
+By **Gia Cát Kiên** · v1.5
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -58,6 +58,10 @@ Khi launcher mở, Windows hỏi quyền quản trị cho bộ ghi. Bấm **Yes*
 
 ### Bước 4. Xem các công tắc
 
+Lần đầu mở, launcher tự chỉ từng phần cho bạn. Bấm **Tiếp** để xem, **Bỏ qua** để thôi, bấm dấu **?** ở góc trên để mở lại.
+
+![Hướng dẫn từng bước trong launcher](hinh/huong-dan.jpg)
+
 Khi launcher hiện **SẴN SÀNG GHI** là dùng được. Năm trong sáu công tắc bên phải bật sẵn:
 
 - **Tự ghi trận**: vào trận là ghi, hết trận tự lưu.
@@ -90,11 +94,19 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
 ## Gắn overlay vào OBS
 
+Lần đầu mở bảng **Streamer**, tool tự chỉ từng bước. Muốn xem lại thì bấm **Hướng dẫn gắn vào OBS** ở góc trên của bảng.
+
+![Hướng dẫn gắn overlay vào OBS](hinh/huong-dan-obs.jpg)
+
+Tóm tắt các bước:
+
 1. Trong launcher bấm **Streamer**, bật **Overlay cho livestream**, rồi bấm **SAO CHÉP**.
-2. Trong OBS thêm nguồn **Trình duyệt** (Browser), dán đường dẫn vừa chép, đặt chiều rộng **1920** và chiều cao **1080**.
-3. Kéo nguồn này lên trên nguồn quay game.
-4. Bấm **Hiện trận mẫu 30 giây** để canh vị trí khi chưa vào trận. Muốn dời khối nào thì bấm **Chỉnh vị trí các khối**.
-5. Biểu đồ Timeline tắt sẵn. Muốn hiện thì đánh dấu ô **Biểu đồ Timeline** trong bảng Streamer.
+2. Trong OBS, ở khung **Nguồn** (Sources) bấm dấu **+**, chọn **Browser** (Trình duyệt), rồi bấm **Tạo mới** (Create New).
+3. Dán đường dẫn vừa chép vào ô URL, đặt chiều rộng **1920** và chiều cao **1080**, bấm **Đồng ý** (OK).
+4. Kéo nguồn này lên trên nguồn quay game và nguồn camera.
+5. Bấm **Hiện trận mẫu 30 giây** để xem thử khi chưa vào trận. Muốn dời khối nào thì bấm **Chỉnh vị trí các khối**.
+6. Biểu đồ Timeline tắt sẵn. Muốn hiện thì đánh dấu ô **Biểu đồ Timeline** trong bảng Streamer.
+7. Tỷ số tự cộng khi một bên đầu hàng trước, chỉ tính trận toàn người thật. Muốn sửa trong OBS thì bấm chuột phải vào overlay, chọn **Tương tác** (Interact), bấm vào tên để gõ, bấm vào số để cộng 1, bấm chuột phải vào số để trừ 1.
 
 ![Bảng Streamer](hinh/streamer.jpg)
 
@@ -118,10 +130,18 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.4
+## Có gì mới ở v1.5
+
+- **Hướng dẫn từng bước trong launcher**: lần đầu mở, chỗ cần xem sáng lên kèm lời chỉ dẫn. Bấm dấu **?** ở góc trên để xem lại.
+- **Hướng dẫn gắn overlay vào OBS**: 10 bước có hình, tự báo khi OBS đã nhận overlay. Mở bảng **Streamer** là thấy.
+- **Bảng Streamer gọn hơn**: bỏ phần giá đỡ tỷ số. Tỷ số vẫn sửa được ngay trong OBS bằng cách bấm chuột phải vào overlay, chọn **Tương tác** (Interact).
+
+<details><summary>v1.4</summary>
 
 - **Không phải bấm Yes mỗi lần mở máy**: bật công tắc **Không hỏi quyền quản trị**, Windows hỏi một lần rồi thôi. Công tắc này tắt sẵn.
 - **Hình nền mới** ở màn khởi động và launcher, do Gia Cát Kiên thiết kế.
+
+</details>
 
 <details><summary>v1.3</summary>
 
