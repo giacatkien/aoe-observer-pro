@@ -6,6 +6,8 @@ By **Gia Cát Kiên** · v1.4
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
+> **Chỉ dùng cho Windows 10 và 11 bản 64-bit.** Không chạy trên Windows 32-bit, Windows 7 và Windows 8.
+
 ![Màn xem lại](xem-lai.jpg)
 
 ## Hình ảnh
@@ -26,7 +28,7 @@ Hình chụp từ tool với các trận chơi với máy. Hình overlay ghép t
 
 ## Cài đặt từng bước
 
-Cần Windows 10 hoặc 11 bản 64-bit và một bản Rise of Rome đã cài sẵn trên máy. Tool không kèm game và không cần cài thêm .NET.
+Cần **Windows 10 hoặc 11 bản 64-bit** và một bản Rise of Rome đã cài sẵn trên máy. Muốn biết máy mình là loại nào, mở **Cài đặt → Hệ thống → Giới thiệu** và xem dòng **Loại hệ thống**. Tool không kèm game và không cần cài thêm .NET.
 
 ### Bước 1. Tải file
 
@@ -107,6 +109,8 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 **Các trận được lưu ở đâu?** Ở chỗ bạn chọn khi mở tool lần đầu. Muốn đổi thì bấm **Đổi chỗ lưu** phía trên danh sách trận; các trận cũ có thể chuyển theo. Bấm **Mở thư mục** để tới thẳng đó.
 
 **Ghi được bản game nào?** Age of Empires bản gốc, Rise of Rome, AOE1R và AoE-HD, chơi một mình hoặc qua mạng. Không ghi được Definitive Edition.
+
+**Windows 32-bit có dùng được không?** Không. Tool chỉ có bản 64-bit. Game là chương trình 32-bit thì vẫn ghi được bình thường, miễn là Windows bản 64-bit.
 
 **Tool không tìm thấy game?** Mở game một lần là tool tự nhận ra.
 
