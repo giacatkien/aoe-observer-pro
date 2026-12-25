@@ -49,6 +49,7 @@ Bấm phím bất kỳ hoặc bấm chuột để vào ngay, không cần đợi
 Danh sách trận chia theo cột: Tất cả, XArena, GPlay, Ego Play, Offline. Mỗi trận có logo nền tảng đã chơi; trận chơi một mình là Offline. Trận qua mạng mà không rõ nền tảng thì ghi "Qua mạng" và nằm trong Tất cả.
 Bấm POV ở trận muốn xem để vào thẳng chế độ POV (xem như người đang chơi). Chọn một trận rồi bấm phím V cũng vậy.
 Thanh điều khiển ở cạnh dưới giống hệt chế độ POV: thanh tua nhiều màu, đồng hồ, tốc độ 0,25x đến 16x, phát lùi, về đầu trận, -5s, +5s, từng khung hình, âm thanh, toàn màn hình.
+Tốc độ tính theo game: 2x chạy bằng 2.0 trong chính trận đó. Trận qua mạng phải chờ mạng nên 2.0 có thể chậm hơn 2 giây trận mỗi giây, xem lại cũng chậm đúng như vậy. Trận mạng ghi bằng bản trước v1.6 thì tính gần đúng theo độ dài cả trận; trận quá ngắn hoặc tạm dừng lâu thì không tính được, 1x là một giây trận mỗi giây.
 Nút vàng "Xem POV" ở góc phải đưa sang chế độ POV; mũi tên cạnh nút để chọn người chơi hoặc tầm nhìn.
 Phím: Space phát/dừng, J và L lùi/tới 5 giây, dấu phẩy và dấu chấm từng khung hình, - và + tốc độ, R phát lùi, M tiếng, H bảng số liệu (đầy đủ, thu gọn, ẩn), V vào POV, E mở timeline cả trận, C bật/tắt camera tự động.
 B bật/tắt map sáng (thấy cả vùng chưa khám phá), G bật/tắt sương mù. Sương mù mở đầu là của tất cả người chơi: chỉ tối chỗ không ai nhìn thấy, không giấu quân bên nào. Mũi tên cạnh nút "Xem POV" chọn sương mù của từng người, hoặc "Không che gì" để thấy hết.
@@ -86,6 +87,11 @@ Vào bằng nút POV trong launcher, nút "Xem POV" hoặc phím V trong màn xe
 - Âm thanh: M bật/tắt, phím lên, xuống chỉnh âm lượng.
 - H hoặc bấm đúp: phóng to màn hình game. F11: toàn màn hình.
 - B: map sáng. G: sương mù. E: timeline cả trận. F1: bảng phím tắt.
+- Độ phân giải: nút cạnh tên người chơi trên thanh điều khiển, hoặc phím S. Trận chơi bản HD vẫn xem được theo khung 1024x768 như bản thường, và ngược lại. "Như người chơi" là đúng cỡ màn hình lúc chơi. Tool hỏi một lần khi bạn vào POV lần đầu và nhớ lựa chọn cho các trận sau.
+  Khi chọn khung nhỏ hơn màn hình thật, khung tự trôi theo con trỏ chuột của người chơi. Quân, nhà, con trỏ và nút bấm vẫn đúng chỗ như lúc chơi.
+- Trận đánh team: nút "Cả team" hoặc phím D để xem màn hình của mọi người cùng phe trên một màn (có ở cả màn xem lại và POV). Hai người thì hai màn, ba bốn người thì xếp thành lưới.
+  Tab hoặc nút mũi tên: đổi sang phe kia. Bấm tên trên màn nào thì nghe tiếng của người đó. Bấm đúp vào một màn: xem riêng người đó. Bấm D lần nữa: về một màn.
+  Trận ghi bằng bản cũ chưa lưu ai cùng phe với ai, nên tool chia theo hai cột của bảng số liệu và ghi là "NHÓM".
 Hai cột bên cạnh cho biết về người đang xem: có bao nhiêu quân và là quân gì, đang nâng cấp công nghệ nào và được mấy phần trăm, đã nâng cấp những gì, đã hạ và đã mất bao nhiêu. Đưa chuột vào từng hình để xem tên.
 Con trỏ chuột: chỉ ghi được khi cửa sổ game đang ở trên cùng. Lúc người chơi chuyển sang cửa sổ khác, mũi tên mờ đi, đứng ở chỗ cuối cùng và có ghi "chuột ở ngoài game". Xem những người chơi khác: cũng thấy con trỏ, khung chọn quân, bấm nút, đặt nhà và dấu ra lệnh. Chuột của họ không có trong máy này, nên thao tác được dựng lại từ lệnh mà quân và nhà của họ thật sự nhận: đúng quân, đúng chỗ, đúng lúc; chỉ đường đi của con trỏ giữa hai lệnh là vẽ thêm. Màn hình ghi rõ "Dựng lại từ lệnh". Tệp cũ chưa lưu lệnh thì dựng từ diễn biến trận, kém chính xác hơn. Số đã hạ chỉ có trong trận ghi từ bản này.
 Người chơi thật trên máy ghi: khung nhìn, con trỏ chuột, quân đang chọn và âm thanh là dữ liệu thật, có trong tệp ghi từ bản 2026-12-23. Tệp cũ hơn không có, nên dùng camera tự động.
@@ -120,5 +126,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Lần đầu mở, tool hỏi lưu bản ghi ở đâu; chọn một ổ trong danh sách hoặc bấm Thư mục khác rồi bấm Lưu ở đây.
 
 BẢN QUYỀN
-AOE Observer Pro v1.5, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.6, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.

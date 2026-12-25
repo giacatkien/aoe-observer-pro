@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.5
+By **Gia Cát Kiên** · v1.6
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -19,6 +19,8 @@ By **Gia Cát Kiên** · v1.5
 | ![Màn POV](hinh/pov.jpg) | ![Timeline](hinh/timeline.jpg) |
 | **Giới thiệu trận trước khi xem** | **Chi tiết trận** |
 | ![Giới thiệu trận](hinh/gioi-thieu-tran.jpg) | ![Chi tiết trận](hinh/chi-tiet.jpg) |
+| **Cả team trên một màn** | **Chọn độ phân giải màn POV** |
+| ![Cả team trên một màn](hinh/ca-team.jpg) | ![Chọn độ phân giải](hinh/do-phan-giai.jpg) |
 
 **Overlay cho OBS**
 
@@ -87,7 +89,8 @@ Nếu launcher báo **CẦN CHO PHÉP** thì lúc mở tool bạn đã chọn No
 Trận vừa ghi nằm đầu danh sách:
 
 - **XEM LẠI**: xem cả bản đồ.
-- **POV**: xem như đang ngồi ở máy của từng người chơi.
+- **POV**: xem như đang ngồi ở máy của từng người chơi. Lần đầu vào, tool hỏi bạn muốn xem ở độ phân giải nào; đổi lại bằng phím **S**.
+- **Cả team**: khi đang xem trận đánh team, bấm phím **D** để thấy màn hình của mọi người cùng phe.
 - **Chi tiết**: đội hình hai bên, các loại quân đã dùng và giờ kích đời 2, 3, 4 của từng người.
 
 Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
@@ -130,11 +133,21 @@ Tóm tắt các bước:
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.5
+## Có gì mới ở v1.6
+
+- **Xem cả team trên một màn**: trận đánh team có thêm nút **Cả team** (phím **D**), hiện màn hình của mọi người cùng phe cạnh nhau. Có ở cả màn xem lại và POV.
+- **Chọn độ phân giải khi xem POV**: bấm nút cạnh tên người chơi hoặc phím **S**. Trận chơi bản HD xem được theo khung 1024×768 như bản thường, và ngược lại.
+- **Tốc độ giống trong game**: 2× khi xem lại chạy bằng 2.0 lúc chơi, kể cả trận qua mạng.
+- **Sửa bản đồ nhỏ** bị mất khi xem POV trận chơi bản HD.
+- **Sửa lỗi POV có thể tự tắt** khi xem lâu.
+
+<details><summary>v1.5</summary>
 
 - **Hướng dẫn từng bước trong launcher**: lần đầu mở, chỗ cần xem sáng lên kèm lời chỉ dẫn. Bấm dấu **?** ở góc trên để xem lại.
 - **Hướng dẫn gắn overlay vào OBS**: 10 bước có hình, tự báo khi OBS đã nhận overlay. Mở bảng **Streamer** là thấy.
 - **Bảng Streamer gọn hơn**: bỏ phần giá đỡ tỷ số. Tỷ số vẫn sửa được ngay trong OBS bằng cách bấm chuột phải vào overlay, chọn **Tương tác** (Interact).
+
+</details>
 
 <details><summary>v1.4</summary>
 
