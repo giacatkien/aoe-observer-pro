@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.8
+By **Gia Cát Kiên** · v1.9
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -115,7 +115,7 @@ Tóm tắt các bước:
 
 ## Cập nhật và gỡ
 
-- **Cập nhật**: tải bản mới ở Releases rồi mở file. Trận đã ghi và lựa chọn của bạn được giữ nguyên.
+- **Cập nhật**: có bản mới thì nút vàng **CẬP NHẬT** hiện cạnh số phiên bản trong launcher, bấm một lần là xong. Đang ghi trận thì chơi xong rồi bấm. Bản v1.8 trở về trước chưa có nút này: tải file ở Releases rồi mở. Trận đã ghi và lựa chọn của bạn được giữ nguyên.
 - **Tắt hẳn**: bấm chuột phải vào biểu tượng ở khay đồng hồ, chọn **Thoát hẳn**. Dấu X chỉ ẩn launcher xuống khay.
 - **Gỡ**: tắt hai công tắc **Không hỏi quyền quản trị** và **Khởi động cùng Windows**, chọn **Thoát hẳn**, rồi xóa thư mục `%LOCALAPPDATA%\AOE Observer Pro`. Các trận đã ghi nằm ở thư mục riêng, không bị xóa theo.
 
@@ -127,16 +127,26 @@ Tóm tắt các bước:
 
 **Windows 32-bit có dùng được không?** Không. Tool chỉ có bản 64-bit. Game là chương trình 32-bit thì vẫn ghi được bình thường, miễn là Windows bản 64-bit.
 
+**Tool có gửi gì lên mạng không?** Lúc mở và cứ 6 giờ một lần, launcher hỏi trang GitHub này bản mới nhất là số mấy. Tool không gửi thông tin về máy hay trận của bạn. File cập nhật chỉ được tải khi bạn bấm nút, và chỉ chạy khi khớp mã SHA-256 ghi trên GitHub.
+
 **Tool không tìm thấy game?** Mở game một lần là tool tự nhận ra.
 
 **Báo lỗi ở đâu?** Mở mục [Issues](https://github.com/giacatkien/aoe-observer-pro/issues), ghi bạn dùng bản game nào và lỗi xảy ra lúc nào. Trang này công khai, nên xóa thông tin riêng trước khi gửi hình.
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.8
+## Có gì mới ở v1.9
+
+- **Nút Cập nhật trong launcher**: khi có bản mới, nút vàng **CẬP NHẬT** hiện cạnh số phiên bản. Bấm một lần là tool tự tải, tự đóng rồi mở bản mới. Trận đã ghi và lựa chọn của bạn được giữ nguyên.
+
+Từ v1.8 trở về trước chưa có nút này, nên lần này bạn tải file ở [Releases](https://github.com/giacatkien/aoe-observer-pro/releases/latest) như cũ.
+
+<details><summary>v1.8</summary>
 
 - **Timeline hiện dần theo trận**: biểu đồ chỉ có từ đầu trận tới lúc đang xem, trận chạy tới đâu thì dài thêm tới đó, giống trong game. Vạch lên đời hiện ra đúng lúc người chơi lên đời, nên không còn lộ trước diễn biến.
 - **Tua bằng Timeline**: bấm hoặc kéo trên biểu đồ để quay lại lúc đã qua. Muốn tua tới phía trước thì dùng thanh thời gian ở dưới.
+
+</details>
 
 <details><summary>v1.7</summary>
 

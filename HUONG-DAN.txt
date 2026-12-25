@@ -15,6 +15,8 @@ Mở "AOE-Observer-Pro.exe" (một tệp duy nhất, để đâu cũng được;
   Không phát hiện được: người khác mở bản đồ trên máy của họ (việc đó không gửi gì sang máy bạn), và việc đổi nền văn minh hay bản đồ trong phòng chờ. Không báo gì không có nghĩa là chắc chắn không ai gian lận.
   Phần này chỉ dùng cho Rise of Rome. Giọng đọc là giọng nữ tiếng Việt có sẵn trong ứng dụng, không cần cài gì thêm (giọng máy, tạo bằng VieNeu-TTS, giấy phép Apache-2.0). Giọng nói gọi "Bạn" hoặc "Người chơi số 2"; tên đầy đủ hiện trên màn hình. Muốn nghe thử thì tắt rồi bật công tắc này.
 Lần đầu mở launcher có phần hướng dẫn từng bước: chỗ đang nói sáng lên, bấm Tiếp để đi tiếp, Bỏ qua (hoặc Esc) để thôi. Muốn xem lại thì bấm dấu ? ở góc trên.
+Nút "Cập nhật" màu vàng hiện cạnh số phiên bản khi trên GitHub có bản mới. Bấm một lần: tool tải bản mới, kiểm tra tệp đúng là tệp trên trang của tool, tự tắt rồi mở bản mới. Trận đã ghi và lựa chọn được giữ nguyên. Đang ghi trận thì chơi xong mới cập nhật được.
+  Lúc mở và cứ 6 giờ một lần, tool hỏi trang GitHub của tool bản mới nhất là số mấy. Tool không gửi thông tin nào về máy hay về trận của bạn. Không có mạng thì tool vẫn chạy như thường.
 Hai ô màu ở góc trên đổi nền than chì vàng hổ phách (mặc định) hoặc tím đêm. Cả hai là tông tối, dịu mắt.
 Nút Streamer cạnh "Kiểm tra hệ thống": overlay cho livestream, đúng bộ overlay gắn vào OBS trước đây, giờ nằm sẵn trong tool.
   - Lần đầu mở bảng này có hướng dẫn 10 bước, kèm hình các chỗ cần bấm trong OBS, và báo khi OBS đã nhận overlay. Xem lại bằng nút "Hướng dẫn gắn vào OBS".
@@ -124,5 +126,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Lần đầu mở, tool hỏi lưu bản ghi ở đâu; chọn một ổ trong danh sách hoặc bấm Thư mục khác rồi bấm Lưu ở đây.
 
 BẢN QUYỀN
-AOE Observer Pro v1.8, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.9, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.
