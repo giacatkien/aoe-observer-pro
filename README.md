@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.2
+By **Gia Cát Kiên** · v1.3
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -46,7 +46,9 @@ Get-FileHash .\AOE-Observer-Pro.exe
 
 ### Bước 3. Chờ tool tự cài
 
-Lần đầu tool tự chép chương trình vào máy trong vài giây, rồi launcher tự mở.
+Lần đầu tool tự chép chương trình vào máy trong vài giây, rồi launcher tự mở và hỏi **lưu trận ở đâu**. Chọn một ổ trong danh sách, hoặc bấm **Thư mục khác** để chỉ tới thư mục của bạn.
+
+![Chọn chỗ lưu trận](hinh/cho-luu.jpg)
 
 Khi launcher mở, Windows hỏi quyền quản trị cho bộ ghi. Bấm **Yes** để ghi được cả các game chạy bằng quyền quản trị, ví dụ game mở qua XArena. Windows hỏi lại mỗi lần bạn mở tool.
 
@@ -100,7 +102,7 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
 ## Câu hỏi thường gặp
 
-**Các trận được lưu ở đâu?** Trong thư mục `AOE-Recordings` ở ổ E: hoặc D:. Máy chỉ có ổ C: thì lưu trong Videos. Bấm **Mở thư mục** trong launcher để tới thẳng đó.
+**Các trận được lưu ở đâu?** Ở chỗ bạn chọn khi mở tool lần đầu. Muốn đổi thì bấm **Đổi chỗ lưu** phía trên danh sách trận; các trận cũ có thể chuyển theo. Bấm **Mở thư mục** để tới thẳng đó.
 
 **Ghi được bản game nào?** Age of Empires bản gốc, Rise of Rome, AOE1R và AoE-HD, chơi một mình hoặc qua mạng. Không ghi được Definitive Edition.
 
@@ -110,7 +112,16 @@ Trong lúc xem, bấm **F1** để hiện bảng phím tắt.
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.2
+## Có gì mới ở v1.3
+
+- **Vào xem là trận chạy luôn**, cả ở màn xem lại lẫn POV, không phải bấm phát.
+- **Đoạn đầu trận mượt hơn**: sửa lỗi hình bị giật và quân đứng rồi nhảy trong những giây đầu.
+- **Chọn chỗ lưu trận**: tool hỏi trong lần mở đầu tiên, sau đó đổi được bằng nút **Đổi chỗ lưu**.
+- Màn chi tiết trận gọn hơn.
+
+Những chỗ mà lúc ghi bị thiếu hình thì khi xem quân vẫn nhảy.
+
+<details><summary>v1.2</summary>
 
 - **Ghi đều hơn**: 25 hình cho mỗi giây trong trận, kể cả khi chơi ở tốc độ nhanh hoặc ổ đĩa đang bận. Bản trước có thể mất hình ở những lúc này.
 - **Mở trận**: trang giới thiệu có đủ người chơi, quân và bản đồ ngay từ đầu. Trận mở lần đầu có thể phải chờ khoảng 2 giây.
@@ -119,6 +130,8 @@ Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 - Bảng quân đang chọn ở màn xem lại nhỏ gọn hơn, đỡ che bản đồ.
 
 Trận đã ghi bằng bản cũ mà thiếu hình thì không khôi phục được.
+
+</details>
 
 ## Tool làm gì với game
 
