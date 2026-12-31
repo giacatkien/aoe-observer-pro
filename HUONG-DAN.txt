@@ -10,7 +10,7 @@ Mở "AOE-Observer-Pro.exe" (một tệp duy nhất, để đâu cũng được;
   Bấm hình cái ghim để giữ lại một trận. Trận bạn tự đổi tên tệp, hoặc lấy lại từ Thùng rác, sẽ không bị tự xóa.
   Bộ ghi raw cũ (thư mục Match-...) cũng tính là trận và cũng theo hạn 7 ngày.
 - Mở xem lại khi hết trận: trận vừa ghi tự bật lên. Nếu bạn đã vào ngay ván mới thì không bật, để khỏi che màn hình. Bấm chuột vào màn hình xem lại một lần rồi mới dùng phím tắt.
-- Cảnh báo can thiệp: trong lúc ghi, tool canh xem có phần mềm nào sửa game không. Tool cũng báo khi có người điều khiển thú hoang (hươu, voi, sư tử...), ra lệnh cho quân của người chơi khác (quân do máy chơi thì không phân biệt được nên không báo), hoặc xóa dân, quân, công trình không phải của họ (của máy chơi thì từ 3 cái trong 20 giây mới báo). Tự xóa quân của mình bằng phím Delete là hợp lệ nên không báo. Có thì đọc to thành tiếng và hiện bảng đỏ trong launcher; trận đó có tam giác đỏ dấu chấm than ngay trước thời lượng: bấm vào để xem ai can thiệp, làm gì, lúc nào, và bấm một dòng để mở xem lại đúng lúc đó. Tắt công tắc là ngừng canh ngay, kể cả đang giữa trận.
+- Cảnh báo can thiệp: trong lúc ghi, tool canh xem có phần mềm nào sửa game không. Tool cũng báo khi có người điều khiển thú hoang (hươu, voi, sư tử...), ra lệnh cho quân của người chơi khác (quân do máy chơi thì không phân biệt được nên không báo), hoặc xóa dân, quân, công trình không phải của họ (của máy chơi thì từ 2 dân hoặc quân, hay từ 8 công trình, trong 20 giây mới báo, vì máy chơi thỉnh thoảng tự bỏ công trình của nó). Tự xóa quân của mình bằng phím Delete là hợp lệ nên không báo. Phần mềm thường mở cạnh game như UniKey, EVKey, Discord, Zalo, OBS, NVIDIA, UltraViewer không bị coi là can thiệp. Bát Vương Đại Chiến cũng vậy, kể cả tài nguyên và dân mà luật chơi đó thưởng. Mã gian lận có sẵn của game, trong trận cho phép dùng mã, cũng không báo. Có thì đọc to thành tiếng, hiện thẻ "Phát hiện hack" ngay trong game (góc phải trên, dưới thanh tài nguyên, 10 giây, chuột bấm xuyên qua được) và hiện bảng đỏ trong launcher; trận đó có tam giác đỏ dấu chấm than ngay trước thời lượng: bấm vào để xem ai can thiệp, làm gì, lúc nào, và bấm một dòng để mở xem lại đúng lúc đó. Tắt công tắc là ngừng canh ngay, kể cả đang giữa trận.
   Phát hiện được: cộng tài nguyên, nhà ở, giới hạn dân, thức ăn ruộng bằng phần mềm (kể cả khi người khác trong trận làm); mở bản đồ, tắt sương mù, sửa mã game trên máy này; trainer đang mở trên máy này.
   Không phát hiện được: người khác mở bản đồ trên máy của họ (việc đó không gửi gì sang máy bạn), và việc đổi nền văn minh hay bản đồ trong phòng chờ. Không báo gì không có nghĩa là chắc chắn không ai gian lận.
   Phần này chỉ dùng cho Rise of Rome. Giọng đọc là giọng nữ tiếng Việt có sẵn trong ứng dụng, không cần cài gì thêm (giọng máy, tạo bằng VieNeu-TTS, giấy phép Apache-2.0). Giọng nói gọi "Bạn" hoặc "Người chơi số 2"; tên đầy đủ hiện trên màn hình. Muốn nghe thử thì tắt rồi bật công tắc này.
@@ -62,6 +62,7 @@ Trận luôn mở toàn màn hình. Nút X màu đỏ ở góc phải của than
 Giữ chuột phải và kéo: di chuyển màn hình theo tay. Giữ chuột trái và kéo: quét chọn nhiều quân cùng lúc. Trên bản đồ nhỏ: bấm để tới chỗ đó, giữ và kéo thì màn hình đi theo, bấm đúp rồi kéo cũng được. Bấm một lần vào quân, công trình: chọn. Bấm chỗ trống: bỏ chọn.
 Chuyển nhanh sang nhà người khác: bấm tên người đó ở bảng GAME THỦ, ngay bên trái bản đồ nhỏ. Người đang xem được tô vàng, hai đội cách nhau một vạch. Cửa sổ hẹp dưới 1000 điểm thì bảng này ẩn đi.
 Trận có can thiệp: trên thanh điều khiển của cả Xem lại và POV có nút tam giác đỏ (phím W), thanh tua có vạch đỏ ở từng lúc. Bấm nút để xem ai, làm gì, lúc nào; bấm một dòng để tới lúc đó. Xem tới đoạn đó thì tool đọc cảnh báo, trừ khi bạn tắt tiếng. Cùng một người làm cùng một việc trong một phút thì chỉ đọc một lần.
+Chuyển tài nguyên: nút hai mũi tên trên thanh điều khiển của cả Xem lại và POV, hoặc phím N. Bảng cho biết ai chuyển cho ai, thịt, gỗ, vàng, đá bao nhiêu, mất phí bao nhiêu và lúc nào; bấm một dòng để tới lúc đó. Khi trận chạy tới lúc có người chuyển, một dòng báo hiện lên vài giây; trong POV chỉ báo lần chuyển của người đang xem. Trận ghi bằng v1.9 trở về trước vẫn xem được, nhưng phải dò từ số tài nguyên của hai bên nên đôi khi không rõ ai chuyển.
 
 CAMERA TỰ ĐỘNG (MÀN XEM LẠI)
 Phím C hoặc nút "Camera tự động" cạnh nút Timeline (cửa sổ nhỏ thì là nút hình máy quay). Lần mở trận sau vẫn nhớ bạn đang bật hay tắt.
@@ -87,6 +88,8 @@ Vào bằng nút POV trong launcher, nút "Xem POV" hoặc phím V trong màn xe
 - Âm thanh: M bật/tắt, phím lên, xuống chỉnh âm lượng.
 - H hoặc bấm đúp: phóng to màn hình game. Nút X ở góc phải: đóng trận xem lại.
 - B: map sáng. G: sương mù. E: timeline. F1: bảng phím tắt.
+- Dân số (pop) và bảng điểm của mọi người luôn hiện trên màn hình game, đúng chỗ như khi bấm F11 và F4 trong game. Trận ghi từ bản này có điểm đúng như game tính; trận ghi trước đó thì điểm được tính lại từ dữ liệu đã ghi nên có dấu "~" (gần đúng).
+- Chuột của người chơi khác: máy họ không gửi chuột sang, nên con trỏ được dựng từ các lệnh họ đã ra (chọn quân, khoanh quân, sai đi, đánh, xây, mua quân, nâng cấp, bấm bản đồ nhỏ). Lúc không ra lệnh, con trỏ chỉ đi lại trên màn hình, không bấm gì.
 - Độ phân giải: nút cạnh tên người chơi trên thanh điều khiển, hoặc phím S. Trận chơi bản HD vẫn xem được theo khung 1024x768 như bản thường, và ngược lại. "Như người chơi" là đúng cỡ màn hình lúc chơi. Tool hỏi một lần khi bạn vào POV lần đầu và nhớ lựa chọn cho các trận sau.
   Khi chọn khung nhỏ hơn màn hình thật, khung tự trôi theo con trỏ chuột của người chơi. Quân, nhà, con trỏ và nút bấm vẫn đúng chỗ như lúc chơi.
 - Trận đánh team: nút "Cả team" hoặc phím D để xem màn hình của mọi người cùng phe trên một màn (có ở cả màn xem lại và POV). Hai người thì hai màn, ba bốn người thì xếp thành lưới.
@@ -96,7 +99,7 @@ Hai cột bên cạnh cho biết về người đang xem: có bao nhiêu quân v
 Con trỏ chuột: chỉ ghi được khi cửa sổ game đang ở trên cùng. Lúc người chơi chuyển sang cửa sổ khác, mũi tên mờ đi, đứng ở chỗ cuối cùng và có ghi "chuột ở ngoài game". Xem những người chơi khác: cũng thấy con trỏ, khung chọn quân, bấm nút, đặt nhà và dấu ra lệnh. Chuột của họ không có trong máy này, nên thao tác được dựng lại từ lệnh mà quân và nhà của họ thật sự nhận: đúng quân, đúng chỗ, đúng lúc; chỉ đường đi của con trỏ giữa hai lệnh là vẽ thêm. Màn hình ghi rõ "Dựng lại từ lệnh". Tệp cũ chưa lưu lệnh thì dựng từ diễn biến trận, kém chính xác hơn. Số đã hạ chỉ có trong trận ghi từ bản này.
 Người chơi thật trên máy ghi: khung nhìn, con trỏ chuột, quân đang chọn và âm thanh là dữ liệu thật, có trong tệp ghi từ bản 2026-12-23. Tệp cũ hơn không có, nên dùng camera tự động.
 Người chơi khác: khung nhìn tự đến chỗ người đó đang ra lệnh. Màn hình ghi rõ đang xem loại nào.
-Nút Chat cạnh Diplomacy, nút Chat trên thanh điều khiển, phím C hoặc Enter: danh sách tin chat của cả trận. Bấm vào một tin thì tới đúng lúc đó.
+Nút Chat cạnh Diplomacy, nút Chat trên thanh điều khiển, phím C hoặc Enter: danh sách tin chat của cả trận. Bấm vào một tin thì tới đúng lúc đó. Màn xem lại thường cũng có nút Chat (phím Enter).
 Trong trận ghi từ bản này, POV của người chơi thật còn có đúng những gì người đó thấy:
 - Nút lệnh của nhà và quân, bảng xây dựng đang mở, số đang chờ huấn luyện và phần trăm (đồng hồ cát), số hàng ở bến cảng.
 - Hình bóng ngôi nhà sắp đặt và dãy tường đang kéo (đỏ là không đặt được), khung kéo chọn quân, dấu lệnh trên đất, số nhóm quân.
@@ -126,5 +129,5 @@ Chép AOE-Observer-Pro.exe sang là chạy, không cần cài gì thêm (Windows
 Tool tự tìm thư mục game; để ở chỗ lạ thì mở game một lần là nhận ra, hoặc chọn khi được hỏi. Lần đầu mở, tool hỏi lưu bản ghi ở đâu; chọn một ổ trong danh sách hoặc bấm Thư mục khác rồi bấm Lưu ở đây.
 
 BẢN QUYỀN
-AOE Observer Pro v1.9, bản quyền © 2026 Gia Cát Kiên.
+AOE Observer Pro v1.10, bản quyền © 2026 Gia Cát Kiên.
 Age of Empires là nhãn hiệu của Microsoft. Tool này không thuộc Microsoft.

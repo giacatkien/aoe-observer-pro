@@ -2,7 +2,7 @@
 
 Tự ghi, xem lại và làm overlay livestream cho **Age of Empires: Rise of Rome**.
 
-By **Gia Cát Kiên** · v1.9
+By **Gia Cát Kiên** · v1.10
 
 **[⬇ Tải AOE-Observer-Pro.exe](https://github.com/giacatkien/aoe-observer-pro/releases/latest/download/AOE-Observer-Pro.exe)** · [Cài đặt từng bước](#cài-đặt-từng-bước) · [Gắn overlay vào OBS](#gắn-overlay-vào-obs) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
 
@@ -70,7 +70,7 @@ Khi launcher hiện **SẴN SÀNG GHI** là dùng được. Năm trong sáu côn
 - **Khởi động cùng Windows**: tool chạy ẩn ở khay đồng hồ mỗi khi bật máy.
 - **Tự xóa trận quá 7 ngày**: chuyển vào Thùng rác. Bấm hình cái ghim ở trận nào thì trận đó được giữ lại.
 - **Mở xem lại khi hết trận**: trận vừa ghi tự bật lên.
-- **Cảnh báo can thiệp**: đọc to khi phát hiện dấu hiệu sửa game.
+- **Cảnh báo can thiệp**: đọc to và hiện thẻ ngay trong game khi phát hiện dấu hiệu sửa game.
 
 Công tắc thứ sáu, **Không hỏi quyền quản trị**, tắt sẵn. Bật lên thì Windows hỏi một lần, từ đó bộ ghi chạy bằng quyền quản trị mà không hỏi lại. Tool làm việc này bằng cách đặt bộ ghi trong `C:\Program Files\AOE Observer Pro` và tạo một tác vụ của Windows chỉ chạy đúng bộ ghi đó. Máy đã nhiễm mã độc thì mã độc có thể lợi dụng tác vụ này, nên chỉ bật trên máy bạn tin tưởng. Windows hỏi lại một lần khi bạn đổi chỗ lưu hoặc cài phiên bản có bộ ghi mới.
 
@@ -135,11 +135,22 @@ Tóm tắt các bước:
 
 Hướng dẫn đầy đủ nằm trong [HUONG-DAN.txt](HUONG-DAN.txt).
 
-## Có gì mới ở v1.9
+## Có gì mới ở v1.10
+
+- **Xem mượt hơn**: hết khựng ở trận đông quân, cả Xem lại lẫn POV.
+- **POV giống người chơi thật hơn**: chuột diễn lại nhiều thao tác hơn hẳn, đi liền mạch. POP và bảng điểm luôn hiện trên màn hình.
+- **Thẻ báo hack hiện ngay trong game**: góc phải trên, không cản chuột, tự tắt sau 10 giây.
+- **Ít báo hack nhầm hơn**: khi mở cùng UniKey, EVKey, Discord, OBS, Steam và phần mềm của card NVIDIA.
+- **Bảng chuyển tài nguyên**: phím **N** ở Xem lại và POV, xem ai chuyển cho ai bao nhiêu.
+- **Chat trong trận ở màn Xem lại**: phím **Enter**.
+
+Đang dùng v1.9 thì bấm nút vàng **CẬP NHẬT** trong launcher. Bản cũ hơn thì tải file ở [Releases](https://github.com/giacatkien/aoe-observer-pro/releases/latest).
+
+<details><summary>v1.9</summary>
 
 - **Nút Cập nhật trong launcher**: khi có bản mới, nút vàng **CẬP NHẬT** hiện cạnh số phiên bản. Bấm một lần là tool tự tải, tự đóng rồi mở bản mới. Trận đã ghi và lựa chọn của bạn được giữ nguyên.
 
-Từ v1.8 trở về trước chưa có nút này, nên lần này bạn tải file ở [Releases](https://github.com/giacatkien/aoe-observer-pro/releases/latest) như cũ.
+</details>
 
 <details><summary>v1.8</summary>
 
